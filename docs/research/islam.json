@@ -1,0 +1,195 @@
+{
+  "text_editions": [
+    {
+      "name": "Tanzil Quran Text v1.1, Uthmani",
+      "language": "Arabic",
+      "url": "https://tanzil.net/download/",
+      "licence": "Creative Commons Attribution 3.0 as stated with Tanzil's explicit terms. Copy and distribute verbatim only, identify Tanzil Project and link to tanzil.net, and retain the copyright notice in copies and files containing substantial portions.",
+      "may_be_changed": false,
+      "note": "Select Uthmani and verse-numbered text or XML. Terms: https://tanzil.net/docs/Text_License. The change flag concerns the publisher's reproduction terms."
+    },
+    {
+      "name": "ClearQuran, Talal Itani, God Edition",
+      "language": "English",
+      "url": "https://clearquran.com/download/",
+      "licence": "CC BY-ND 4.0 International. Free use, storage, format conversion and distribution including commercial use, with wording unchanged and credit as ‘Translation by Talal Itani, ClearQuran.com’.",
+      "may_be_changed": false,
+      "note": "Choose Plain text under God Edition. The publisher also provides a separately labeled Allah Edition."
+    },
+    {
+      "name": "The Koran (Al-Qur’an), J. M. Rodwell with introduction by G. Margoliouth, Project Gutenberg #2800",
+      "language": "English",
+      "url": "https://www.gutenberg.org/ebooks/2800",
+      "licence": "Public domain in the USA. Gutenberg allows copying, distributing and creating derivatives of the U.S. public-domain text without its terms when all references to Project Gutenberg are removed. Its trademark terms apply when retaining its branding. Check local copyright outside the USA.",
+      "may_be_changed": true,
+      "note": "Plain Text UTF-8 and HTML. Historical translation with chapters rearranged in a proposed chronological sequence and historical editorial material. Do not align by file order. Terms: https://www.gutenberg.org/policy/license.html"
+    }
+  ],
+  "second_sources": [
+    {
+      "name": "King Fahd Glorious Qur’an Printing Complex, Madinah muṣḥaf for print. Compare the Ḥafṣ page artwork and marks against the Tanzil output.",
+      "url": "https://qurancomplex.gov.sa/mushaf-printing"
+    },
+    {
+      "name": "Quran Foundation, Quran.com verse reader. Compare translations by matching translator and sūrah:āyah. A different website may share an Arabic data source.",
+      "url": "https://quran.com/al-fatihah"
+    },
+    {
+      "name": "University of Leeds Quranic Arabic Corpus, word-by-word display and grammar. Compare token boundaries and morphology.",
+      "url": "https://corpus.quran.com/wordbyword.jsp?chapter=1"
+    }
+  ],
+  "pictures": {
+    "never_show": [
+      "Allah embodied as a person, creature or physical form. Egypt’s Dar al-Ifta explicitly rejects using AI to give the divine essence a form.",
+      "Depictions that desecrate sacred figures. Ayatollah Ali al-Sistani prohibits representations that demean sacred persons even though he permits respectful portrayals under conditions."
+    ],
+    "disputed": [
+      "Egypt’s Sunni Dar al-Ifta prohibits portraying Muhammad and other prophets or messengers. It reports that Al-Azhar’s Islamic Research Academy resolution 100 also prohibits portraying the ten Companions promised Paradise and the Prophet’s household.",
+      "Twelver Shia jurist Ayatollah Ali al-Sistani permits drawing or staging Muhammad, earlier prophets and the infallible Imams if the portrayal preserves their standing and shows due reverence. This is his published position.",
+      "Egypt’s Dar al-Ifta permits ordinary photographs and drawings under stated propriety conditions. Al-Sistani permits flat drawings of humans and animals and, as an obligatory precaution, calls for avoiding three-dimensional figures of animate beings."
+    ],
+    "usually_accepted": [
+      "Geometric patterns, vegetal ornament and architectural imagery are well-established motifs in Islamic art. The Metropolitan Museum documents their use in religious settings and objects.",
+      "Legible Arabic calligraphy is an established decorative tradition. For Qur’anic inscriptions, display and handling still raise the placement questions discussed by Dar al-Ifta."
+    ],
+    "urls": [
+      "https://www.dar-alifta.org/ar/Fatwa/Details/22369/حكم-استخدام-الذكاء-الاصطناعي-ai-في-تجسيد-الذات-الإلهية",
+      "https://www.dar-alifta.org/en/fatwa/details/10769/depicting-the-prophets-and-messengers-in-movies",
+      "https://www.dar-alifta.org/en/fatwa/details/5987/what-is-the-islamic-ruling-on-photography-and-drawing-humans",
+      "https://www.sistani.org/english/qa/01292/",
+      "https://www.sistani.org/arabic/qa/0487/",
+      "https://www.sistani.org/files-new/book-pdf/arabic-menhaj-2-1439.pdf#page=21",
+      "https://www.metmuseum.org/essays/geometric-patterns-in-islamic-art",
+      "https://www.dar-alifta.org/en/fatwa/details/22087/printing-a-quranic-verse-on-physical-forms-of-money"
+    ]
+  },
+  "recitation": {
+    "synthetic_voice": "Egypt’s Sunni Dar al-Ifta permits AI-assisted electronic muṣḥafs and synthetic recitation as aids to accurate reading and memorization, with prior review by the competent authorities for Qur’an text and recitation. IslamQA permits a cloned voice for a permissible, non-harmful purpose with the voice owner’s consent and distinguishes the recording from that person actually reciting. Islamweb fatwa 495205 rejects using then-current synthesis for Qur’an, hadith and dhikr because of the risk of errors. No Twelver Shia ruling specifically addressing synthetic Qur’an recitation was found in the authorities checked.",
+    "music_with_scripture": "Egypt’s Dar al-Ifta prohibits reciting the Qur’an with musical instruments or treating the recitation as a song. Al-Sistani forbids reciting Qur’an, supplications and dhikr in the tunes conventionally associated with entertainment gatherings. These sources address accompaniment or performance style as specified. Ask the relevant authority about the exact edit, including a separate background track or audio effects.",
+    "urls": [
+      "https://www.dar-alifta.org/ar/fatwa/details/22522/%D8%AD%D9%83%D9%85-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%B5%D8%A7%D8%AD%D9%81-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%AA%D9%84%D8%A7%D9%88%D8%A7%D8%AA-%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+      "https://islamqa.info/en/answers/512399",
+      "https://www.islamweb.org/ar/fatwa/495205/الذكاء-الاصطناعي-وسيلة-له-حكم-ما-استخدم-فيه",
+      "https://www.dar-alifta.org/en/article/details/498/dar-al-ifta-reciting-the-quran-accompanied-with-musical-instruments-is-prohibit",
+      "https://www.sistani.org/files-new/book-pdf/arabic-menhaj-2-1439.pdf#page=21"
+    ]
+  },
+  "handling": [
+    "Egypt’s Dar al-Ifta describes ritual purity for direct contact with the physical muṣḥaf, with limited teaching-related allowances reported. Al-Sistani forbids touching Arabic Qur’anic script without wuḍūʾ. He applies obligatory precaution to Allah’s name and distinctive attributes in any language and recommends avoiding contact without wuḍūʾ with the names of Muhammad, the infallible Imams and Fatimah al-Zahra. Sources: https://www.dar-alifta.org/en/fatwa/details/22087/printing-a-quranic-verse-on-physical-forms-of-money, https://www.sistani.org/files-new/book-pdf/english-islamic-laws-4th-edition.pdf#page=69",
+    "Al-Sistani’s office forbids ordinary rubbish disposal for Qur’an pages and paper bearing the names of Allah or the Infallibles where it would be desecration. It permits erasing the words, burying the pages in a clean place or shredding them. Source: https://www.sistani.org/english/qa/01296/",
+    "Egypt’s Dar al-Ifta advises safeguarding verses from degrading use and reports juristic objections to writing verses or Allah’s names on coins, walls and surfaces that are spread out. Islamweb forbids bringing a phone into the toilet while its screen visibly displays verses and permits carrying one with the text stored and hidden. Sources: https://www.dar-alifta.org/en/fatwa/details/22087/printing-a-quranic-verse-on-physical-forms-of-money, https://www.islamweb.net/en/fatwa/91394/Entering-the-toilet-with-a-mobile-phone-which-contains-Quranic-verses",
+    "Editorial honorifics vary. Egypt’s Dar al-Ifta commonly uses ‘peace and blessings be upon him’ for Muhammad and ‘may Allah be pleased with him’ for Companions. Twelver publisher I.M.A.M. uses a blessing that includes Muhammad’s family and ‘peace be upon him/her’ for the Imams and Fatimah. Its house style also documents honorifics for God. Sources: https://www.dar-alifta.org/en/fatwa/details/22087/printing-a-quranic-verse-on-physical-forms-of-money, https://imam-us.org/wp-content/uploads/2026/02/IMAM-Style-Guide-V1-for-External-Use_Final-18Feb2026.pdf"
+  ],
+  "translation": [
+    "Label English as a translation of the meanings and identify the translator and edition. Egypt’s Dar al-Ifta distinguishes the Arabic Qur’an from the human rendering of its meanings and requires specialist review for accuracy, including attention to Arabic idiom, context and occasions of revelation. Its guidance reserves deriving rulings to qualified specialists working with the Arabic sources. Source: https://www.dar-alifta.org/en/fatwa/details/22595/deriving-legal-rulings-from-the-translations-of-the-quran",
+    "Egypt’s Dar al-Ifta prohibits relying entirely on an AI application to interpret the Qur’an and taking its explanations as an independent source. Keep translator wording, commentary and captions clearly identified. Source for the ruling: https://dar-alifta.org/ar/fatwa/details/22413/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%81%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A"
+  ],
+  "secondary_texts": [
+    "Sunni hadith cataloging: record collection, book or chapter, report number and edition or numbering scheme, plus translator and the named grader where applicable. Sunnah.com explains divergent Arabic and English numbering and identifies graders such as al-Albani and Darussalam. Examples of grades include ṣaḥīḥ (sound), ḥasan (good) and ḍaʿīf (weak). Source: https://sunnah.com/about",
+    "Twelver hadith cataloging: cite collection, volume or book, chapter and report number, plus the critical work and scholar behind a reported grade. For al-Kāfī 1/2/22/2, Thaqalayn displays al-Majlisi’s majhūl (unknown) and al-Behbudi’s ṣaḥīḥ (sound) assessments side by side. Source: https://thaqalayn.com/hadith/1/2/22/2",
+    "Supplications, visitation texts and devotional poems: record genre, author or attributed speaker, collection and item number or title, and the translation or edition. For transmitted prayers, distinguish the collection citation from an authentication judgment. For composed nasheeds or elegies, record poet, performer and rights separately, and identify any Qur’an or hadith quotation within the work. Examples of source records: https://sunnah.com/hisn and https://al-islam.org/book/export/html/18815"
+  ],
+  "calendar": {
+    "system": "Hijri (AH), twelve lunar months. The dates below refer to Hijri months. Egypt’s Dar al-Ifta starts from crescent sighting and uses reliable astronomy to exclude impossible sighting claims. Al-Sistani recognizes naked-eye sighting, qualifying testimony or confidence, and completion of thirty days, with a shared-horizon criterion for applying a sighting elsewhere. Local observance dates can differ. Sunni examples here name the authorities or schools. Shia legal details here are Twelver and chiefly from al-Sistani.",
+    "festivals": [
+      {
+        "name": "Ramadan",
+        "when": "The ninth Hijri month, beginning on 1 Ramadan as established by the community’s month-start authority."
+      },
+      {
+        "name": "Eid al-Fitr",
+        "when": "1 Shawwal, the first day after Ramadan."
+      },
+      {
+        "name": "Day of Arafah",
+        "when": "9 Dhu al-Hijjah, during Hajj."
+      },
+      {
+        "name": "Eid al-Adha",
+        "when": "10 Dhu al-Hijjah, following the Day of Arafah."
+      },
+      {
+        "name": "Ashura",
+        "when": "10 Muharram. Egypt’s Dar al-Ifta recommends a fast on Ashura with the preceding or following day. I.M.A.M. describes Twelver mourning for Husayn at Karbala and prefers abstaining until after Asr as mourning."
+      },
+      {
+        "name": "Arbaeen",
+        "when": "20 Safar. I.M.A.M. reports al-Sistani’s office fixes it on that date regardless of Muharram’s length."
+      },
+      {
+        "name": "Mawlid",
+        "when": "12 Rabi al-Awwal in Egypt’s Dar al-Ifta calendar. I.M.A.M.’s Twelver manual gives 17 Rabi al-Awwal as the prevailing date in its tradition. Sunni scholar Muhammad Salih al-Munajjid rejects celebrating Mawlid."
+      },
+      {
+        "name": "Eid al-Ghadir",
+        "when": "18 Dhu al-Hijjah in I.M.A.M.’s Twelver calendar."
+      }
+    ],
+    "daily_prayers": [
+      {
+        "name": "Fajr (Ṣubḥ)",
+        "time": "True dawn to sunrise in both cited traditions."
+      },
+      {
+        "name": "Dhuhr (Ẓuhr)",
+        "time": "Begins after local solar noon. Standard Sunni scheduling ends it when Asr starts. Al-Sistani gives Dhuhr and Asr a period from solar noon to sunset, with precedence for Dhuhr and reserved time for each at its respective end."
+      },
+      {
+        "name": "Asr (ʿAṣr)",
+        "time": "In the Sunni Maliki, Shafi‘i and Hanbali schools and the view of Abu Hanifa’s two leading students, begins at one object-length of additional shadow beyond the noon shadow. Abu Hanifa’s view uses two. Under al-Sistani it can follow Dhuhr without waiting for a shadow threshold and ordinarily ends at sunset."
+      },
+      {
+        "name": "Maghrib",
+        "time": "Sunni baseline begins at sunset, with twilight marking the transition to Isha. Al-Sistani’s worship summary gives the obligatory precaution of waiting until the post-sunset redness in the east has passed overhead. Maghrib precedes Isha."
+      },
+      {
+        "name": "Isha (ʿIshāʾ)",
+        "time": "In Sunni scheduling, begins after evening twilight disappears, with school-specific twilight and end-time details. Al-Sistani allows it after Maghrib within the shared evening window and ordinarily before the midpoint between sunset and true dawn. His paired windows allow five prayers in three time periods. Egypt’s Dar al-Ifta gives separate appointed times as the Sunni default and permits combining for qualifying need in its cited answer."
+      }
+    ],
+    "urls": [
+      "https://www.dar-alifta.org/en/article/details/1914/the-islamic-calendar-a-festive-tree-bearing-fruits-of-mercy",
+      "https://www.dar-alifta.org/en/fatwa/details/6202/learning-about-astronomy-and-using-it-to-calculate-the-beginning-of-ramadan",
+      "https://www.sistani.org/english/book/48/2297/",
+      "https://imam-us.org/wp-content/uploads/2022/03/IslamicLawsofFastingPDF.pdf#page=63",
+      "https://imam-us.org/clarification-regarding-the-determination-of-arbaeen",
+      "https://imam-us.org/get-answers/is-it-permissible-to-fast-on-ashura",
+      "https://islamqa.info/en/answers/249",
+      "https://www.dar-alifta.org/en/fatwa/details/917/fasting-on-the-days-of-tashreeq",
+      "https://www.sistani.org/english/book/26890/8501/",
+      "https://www.sistani.org/english/book/49/2406/",
+      "https://sunnah.com/muslim/5",
+      "https://seekersguidance.org/answers/hanafi-fiqh/why-does-the-hanafi-school-differ-regarding-the-prayer-times/",
+      "https://www.dar-alifta.org/ar/Fatwa/Details/24064/حكم-جمع-صلاة-العصر-قبل-وقتها-في-الحضر-بسبب-الحاجة",
+      "https://imam-us.org/the-crescent-moon-of-the-month-of-dhu-al-hijjah-1442-a-h",
+      "https://ask.imam-us.org/dictionary"
+    ]
+  },
+  "groupings": [
+    "Qur’an and study: Arabic sūrahs, named translations of meanings, tafsir and recitation editions.",
+    "Ritual prayer (ṣalāh): daily prayer guides, Friday prayer, adhān and iqāmah variants.",
+    "Personal supplication (duʿāʾ): travel prayers, prayers for forgiveness, Hisn al-Muslim and al-Sahifa al-Sajjadiyya.",
+    "Remembrance and blessings: morning and evening adhkār, tasbīḥ and ṣalawāt.",
+    "Hadith and transmitted teachings: Ṣaḥīḥ al-Bukhārī, Ṣaḥīḥ Muslim, al-Kāfī and attributed reports from the Imams.",
+    "Seasonal worship and visitation: Ramadan, Eid takbīr, Hajj supplications and Twelver Ziyārat al-Arbaeen.",
+    "Devotional poetry and song: nasheeds, qaṣīdas and Karbala elegies (marsiya or noha)."
+  ],
+  "common_ai_mistakes": [
+    "Drawing Arabic-looking marks as scripture, reversing right-to-left title cards, splitting joining letters, or dropping shadda, vowel signs and Qur’anic pause marks.",
+    "Inserting an opening basmala before Sūrah 9, offsetting verse numbers by counting every chapter-opening basmala as a numbered verse, or mixing Ḥafṣ text data with a Warsh audio track.",
+    "Synthesizing an incorrect consonant, vowel length, nasalization or stop, or resuming at a word that changes the intended sense.",
+    "Inventing a hadith, collection number or grade, conflating two translators, or presenting tafsir or newly generated prose as a verse.",
+    "Rendering Allah as a figure, passing off a generated portrait as a historical likeness, or showing Muhammad in material intended for audiences who follow Dar al-Ifta’s depiction prohibition.",
+    "Using three Twelver prayer periods as a claim that there are three prayers, and publishing a single fixed Gregorian Eid date across different moon-sighting communities.",
+    "Treating Sistani’s recommended testimony concerning Ali as a required line of the adhān. His office specifically distinguishes the two. Source: https://www.sistani.org/english/book/26890/8501/",
+    "Showing the forehead resting on carpet in a Twelver prayer demonstration that calls for a natural prostration surface. Depict the actual setup used by the community, such as use of a clay turbah. Source: https://ask.imam-us.org/dictionary"
+  ],
+  "ask_a_person": [
+    "Ask a qualified Qur’an teacher and the appropriate text or recitation review authority to verify the reading tradition, verse boundaries, stops, Arabic layout, pronunciation and the intended use of any synthetic voice. Source: https://www.dar-alifta.org/ar/fatwa/details/22522/%D8%AD%D9%83%D9%85-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D8%B5%D8%A7%D8%AD%D9%81-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A3%D9%88-%D8%AA%D9%84%D8%A7%D9%88%D8%A7%D8%AA-%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9",
+    "Ask a Sunni scholar of the relevant school or the audience’s Twelver marjaʿ office to review sacred figures, historical reenactments and any accompaniment or effects in the final video. Sources: https://www.dar-alifta.org/en/fatwa/details/10769/depicting-the-prophets-and-messengers-in-movies, https://www.sistani.org/english/qa/01292/, https://www.dar-alifta.org/en/article/details/498/dar-al-ifta-reciting-the-quran-accompanied-with-musical-instruments-is-prohibit, https://www.sistani.org/files-new/book-pdf/arabic-menhaj-2-1439.pdf#page=21",
+    "Ask a trained translator or exegete to check any new translation, caption or commentary, and a hadith specialist from the applicable tradition to check disputed attributions and grades. Sources: https://www.dar-alifta.org/en/fatwa/details/22595/deriving-legal-rulings-from-the-translations-of-the-quran, https://sunnah.com/about, https://thaqalayn.com/hadith/1/2/22/2",
+    "Ask the local mosque or community authority which moon-sighting criteria and prayer timetable to publish, including the Asr convention and high-latitude adjustments where relevant. Sources: https://www.dar-alifta.org/en/fatwa/details/6202/learning-about-astronomy-and-using-it-to-calculate-the-beginning-of-ramadan, https://www.sistani.org/english/qa/01157/, https://seekersguidance.org/answers/hanafi-fiqh/why-does-the-hanafi-school-differ-regarding-the-prayer-times/",
+    "Ask the relevant scholar how to handle printed proofs, publicity materials and displays bearing Qur’anic words or sacred names when the medium or placement creates a question of respect. Sources: https://www.dar-alifta.org/en/fatwa/details/22087/printing-a-quranic-verse-on-physical-forms-of-money, https://www.sistani.org/english/qa/01296/"
+  ]
+}

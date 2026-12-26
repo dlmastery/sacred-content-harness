@@ -1,0 +1,32 @@
+# Strict by default, following SGPC's published directive on portrayals. Sources: docs/research/sikh.json
+name = "Sikh"
+[respect]
+rules = ["Gurbani is copied letter for letter with its ang, raag and author.", "Never portray the Gurus, their families, the Sahibzade, martyrs or the Guru Granth Sahib in any image or film.", "Say whether English is a literal translation or an interpretation.", "Keep Japji Sahib and Jaap Sahib apart, and say which collection a composition is from."]
+[library]
+kinds = ["nitnem", "shabad", "ardas", "history", "article"]
+priority = ["nitnem", "shabad", "ardas", "history", "article"]
+groups = [ { name = "Nitnem", name_local = "ਨਿਤਨੇਮ", figures = ["nitnem"] }, { name = "Shabads by raag", name_local = "ਸ਼ਬਦ", figures = ["shabad"] }, { name = "Ardas and ceremonies", name_local = "ਅਰਦਾਸ", figures = ["ardas"] }, { name = "Gurpurabs", name_local = "ਗੁਰਪੁਰਬ", figures = ["gurpurab"] } ]
+[sources]
+exact = true
+compare = "exact"
+exact_kinds = ["nitnem", "shabad"]
+canonical_editions = { "Shabad OS (SGPC)" = ["github.com/shabados/database", "raw.githubusercontent.com/shabados/database"] }
+agreement = 1.0
+[meaning]
+mode = "published"
+[pictures]
+mode = "no_living_beings"
+never_show = ["God", "Guru", "family of the Guru", "Sahibzade", "warrior", "martyr", "Guru Granth Sahib", "ceremony"]
+check = ["No person at all.", "No invented Gurmukhi.", "The Ik Onkar and the Khanda are not confused."]
+[recitation]
+mode = "human_only"
+[look]
+accent = "#1b3f8b"
+glow = "#f29f05"
+night = "#0b1433"
+script_font = "'Noto Serif Gurmukhi', serif"
+[day]
+stops = [ { time = "05:00", name = "Amrit vela", kinds = ["nitnem"] }, { time = "18:30", name = "Rehras Sahib", kinds = ["nitnem"] }, { time = "21:30", name = "Kirtan Sohila", kinds = ["nitnem"] } ]
+[[festivals]]
+name = "Vaisakhi"
+when = "from the calendar your gurdwara follows"

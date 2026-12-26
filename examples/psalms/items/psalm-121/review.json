@@ -1,0 +1,33 @@
+{
+ "reviewer": "gpt",
+ "notes": [
+  {
+   "n": 3,
+   "lang": "en",
+   "old": "He will not allow your foot to be moved. The one who keeps you will not slumber.",
+   "new": "He will not let your foot slip. The one who keeps you will not slumber.",
+   "reason": "The image is of losing one's footing. In current English, 'your foot to be moved' can suggest that someone moves the foot.",
+   "sure": true,
+   "outcome": "applied"
+  },
+  {
+   "n": 5,
+   "lang": "en",
+   "old": "Yahweh is your keeper. Yahweh is your shade on your right hand.",
+   "new": "Yahweh is your keeper. Yahweh is your shade at your right hand.",
+   "reason": "The image places Yahweh beside the person. 'On your right hand' can sound as if the shade falls on the hand itself.",
+   "sure": true,
+   "outcome": "applied"
+  },
+  {
+   "n": 7,
+   "lang": "en",
+   "old": "Yahweh will keep you from all evil. He will keep your soul.",
+   "new": "Yahweh will keep you from all evil. He will safeguard your life.",
+   "reason": "The World English Bible itself says soul here; the meaning stays with the text",
+   "sure": false,
+   "outcome": "declined"
+  }
+ ],
+ "meaning_sha": "9f971c7cd96e895adb699f9c8bd9e70daf0af664868664a94d3d2502a55a1ef9"
+}

@@ -1,0 +1,268 @@
+{
+  "text_editions": [
+    {
+      "name": "SuttaCentral Bilara, Mahāsaṅgīti Pāli root texts",
+      "language": "Pāli in Roman script",
+      "url": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms",
+      "licence": "SuttaCentral identifies the ancient original texts as public domain and releases its own original material under CC0 1.0 unless otherwise specified.",
+      "may_be_changed": true,
+      "note": "Theravāda canonical source-language corpus. The published branch supplies segment-keyed JSON, for example MN 10 at https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/mn/mn10_root-pli-ms.json. Licence policy: https://suttacentral.net/licensing?lang=en. Preserve a snapshot reference for reproducible citations."
+    },
+    {
+      "name": "SuttaCentral Bilara, Bhikkhu Sujato's Pāli discourse translations",
+      "language": "English",
+      "url": "https://github.com/suttacentral/bilara-data/tree/published/translation/en/sujato/sutta",
+      "licence": "CC0 1.0 Universal. The translator explicitly invites copying, adaptation and alteration, and separately asks users to respect Buddhist community values and refrain from AI training, model or algorithm development, and use in AI-derived technologies.",
+      "may_be_changed": true,
+      "note": "Freely reusable English translation under CC0; the translator's separate AI request matters for this project. Four main Nikāyas and selected shorter texts, rather than a translation of the whole Pāli canon. Example aligned JSON: https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/mn/mn10_translation-en-sujato.json. Translator's statements: https://github.com/suttacentral/bilara-data/blob/published/_publication.json."
+    },
+    {
+      "name": "CBETA Chinese Buddhist Canon, Taishō Tripiṭaka TEI XML",
+      "language": "Classical Chinese, including early Chinese translations from Indic languages",
+      "url": "https://github.com/cbeta-git/xml-p5a",
+      "licence": "CBETA lists Taishō volumes 1–85 under CC BY-NC-SA 4.0. Its use notice limits the database to nonprofit use and asks that redistributions, excerpts and reprocessed publications preserve substantive content and carry the notice and version. Its FAQ says its Taishō authorization covers digital distribution and excludes print publication rights.",
+      "may_be_changed": false,
+      "note": "False refers to changes to substantive scripture wording under CBETA's published reuse guidance. The CC label itself allows adaptations under its conditions. Use TEI P5a XML and Taishō numbers, for example Kumārajīva's Lotus Sūtra, T262, at https://github.com/cbeta-git/xml-p5a/blob/master/T/T09/T09n0262.xml. The archive also includes material outside the general CC terms. Check the specific text and contact the original rights holder about print or other use beyond CBETA's terms. Notices: https://cbeta.org/copyright and https://cbeta.org/en/faq."
+    },
+    {
+      "name": "84000 Reading Room, English translations of the Tibetan Kangyur",
+      "language": "English translated from Tibetan, with other witnesses consulted as documented per edition",
+      "url": "https://84000.co/translation/toh21.pdf",
+      "licence": "84000's draft site terms specify CC BY-NC-ND 4.0 International for published translations. Credit 84000 and share complete, unaltered translations noncommercially. The draft terms say to seek permission for excerpts or alterations. Some downloadable editions, such as Toh 245, carry CC BY-NC-ND 3.0 in the file.",
+      "may_be_changed": false,
+      "note": "The linked Heart Sūtra, Toh 21, is a Mahāyāna scripture in the Tibetan canon studied and recited in Tibetan Vajrayāna communities. Use published HTML, PDF or EPUB and retain the Toh number, translation team and version. The draft terms describe partner-only API access. Check the notice on the specific edition. Sources: https://www.84000.co/documents/terms-of-use and https://84000.co/translation/toh245.pdf#page=3."
+    }
+  ],
+  "second_sources": [
+    {
+      "name": "Vipassana Research Institute, Chaṭṭha Saṅgāyana Pāli Tipiṭaka, for comparing the Pāli of MN 10 and other discourses by collection and title",
+      "url": "https://tipitaka.org/index.html"
+    },
+    {
+      "name": "Dhammatalks.org, Ṭhānissaro Bhikkhu's independent English translation of MN 10, Satipaṭṭhāna Sutta",
+      "url": "https://www.dhammatalks.org/suttas/MN/MN10.html"
+    },
+    {
+      "name": "BDK America, Tsugunari Kubo and Akira Yuyama's Lotus Sutra, independent English translation of the Chinese text catalogued by CBETA as T262",
+      "url": "https://www.bdkamerica.org/product/the-lotus-sutra-revised-second-edition/"
+    },
+    {
+      "name": "Sōtō Zen Administrative Headquarters, Heart Sūtra in its daily service book. Compare with 84000 Toh 21 as a related recension with a different liturgical and textual history",
+      "url": "https://www.sotozen.com/eng/practice/sutra/scriptures.html"
+    },
+    {
+      "name": "CBETA Online, Xuanzang's short Chinese Heart Sūtra, T251. Compare with the longer Tibetan recension translated by 84000",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0251"
+    }
+  ],
+  "pictures": {
+    "never_show": [
+      "FPMT, relaying Lama Zopa Rinpoche's instructions, says Dharma images and texts should not be stepped over or placed where feet or buttocks point at them. Its examples of disrespectful placements include auspicious symbols on cushions people sit on or painted on the ground.",
+      "FPMT advises against tattoos of holy beings, mantras or Dharma quotations and advises people who already have such tattoos to treat them respectfully and avoid tattooing over them."
+    ],
+    "disputed": [
+      "Sacred images on clothing: FPMT advises against this in general, while Lama Zopa Rinpoche allows a shirt bearing a holy image or word if it is treated respectfully, including separate washing and avoiding lying on it. The Thai Ministry of Culture guidance advises against Buddhist symbols on wearable products, with an exception for cloth used as a Buddha-image covering or for a specifically respectful and auspicious purpose.",
+      "Context and framing: FPMT advises keeping a sacred figure's head and body intact when cropping promotional materials. The Met's educational primer exhibits historical Buddhist objects of varied forms, including an isolated sculptural Buddha head. Museum display and devotional layout serve different purposes."
+    ],
+    "usually_accepted": [
+      "FPMT explicitly accepts holy images on posters and brochures that invite people to Dharma teachings and advises placing those materials high and away from floors and restrooms.",
+      "FPMT encourages making and honoring statues, stupas and other sacred objects, while the Met documents devotional images of Śākyamuni, Amitābha and bodhisattvas in distinct Buddhist settings."
+    ],
+    "urls": [
+      "https://fpmt.org/edu-news/showing-respect-to-holy-objects/",
+      "https://fpmt.org/education/teachings/holy-objects/",
+      "https://surveillance.m-culture.go.th/web-upload/migrate/surveillance/download/article/article_20210429114805.pdf#page=53",
+      "https://www.metmuseum.org/it/primer/buddhism",
+      "https://www.metmuseum.org/art/collection/search/38172"
+    ]
+  },
+  "recitation": {
+    "synthetic_voice": "No ruling found on synthetic recitation as a devotional or ritual act across these traditions. Voice, a SuttaCentral companion project for early Buddhist texts, explicitly uses AI narration alongside human recordings and supports text-to-speech for accessibility and study. Separately, Bhikkhu Sujato asks users of his CC0 translations to avoid AI training, model or algorithm development, and use in AI-derived technologies. For Vajrayāna, 84000's warning on Toh 431 refers readers to their own lineage about eligibility to read or share that tantra. CBETA also directs readers to qualified spiritual mentors for questions of lineage transmission and practice. These sources address different uses of text and audio.",
+    "music_with_scripture": "Pāli AN 5.209 lists drawbacks of reciting Dhamma in a drawn-out singing voice. Ṭhānissaro Bhikkhu's Buddhist Monastic Code explains this as monastic discipline and notes that intoning is permitted. In Jōdo Shinshū, Buddhist Churches of America documents liturgical chanting and congregational hymns called gathas, sometimes with accompaniment, and Rev. Marvin Harada describes a particular service with music and melodic chanting. Dharma Drum Mountain distinguishes formal Chan practice with instruments such as a wooden fish or bell from solitary sessions where it says those instruments and audible chanting are optional. These examples describe services and practice. No source reviewed establishes a general rule for adding a soundtrack under a scripture reading.",
+    "urls": [
+      "https://sc-voice.github.io/sc-voice/en/100-welcome.html",
+      "https://github.com/suttacentral/bilara-data/blob/published/_publication.json",
+      "https://read.84000.co/data/toh431_84000-the-tantra-of-candamaharosana.pdf#page=3",
+      "https://cbeta.org/en/faq",
+      "https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/an/an5/an5.209_translation-en-sujato.json",
+      "https://origin.dhammatalks.org/vinaya/bmc/Section0047.html",
+      "https://www.buddhistchurchesofamerica.org/chanting",
+      "https://www.buddhistchurchesofamerica.org/music",
+      "https://www.buddhistchurchesofamerica.org/post/the-dharma-should-be-enjoyable",
+      "https://ddmenglish.ddm.org.tw/portal_e2_page.php?cnt_id=6&up_page=1"
+    ]
+  },
+  "handling": [
+    "Lama Zopa Rinpoche's FPMT guidance treats printed texts and devices holding Dharma as sacred. Keep them away from feet and seats, avoid stepping over them or putting them directly on a floor or bed, and avoid placing glasses, malas or similar objects on top. He describes wrapping or covering books after use.",
+    "FPMT advises against printing Dharma quotations, mantras and sacred syllables on ordinary shirts because of how the clothes are used and washed. It extends respectful treatment to gurus' names, signatures and handwriting. Lama Yeshe Wisdom Archive materials describe separate, respectful disposal of worn-out Dharma pages, including a prescribed burning practice.",
+    "The sources consulted use Buddhist titles and epithets, such as Śākyamuni Buddha, the Blessed One, Bhikkhu, Ajahn and Rinpoche. No common rule was found for a divine-name formula or a phrase to append after every name. Amaravati's account records Ajahn Sumedho emphasizing the term bhikkhu and counseling against attaching too much importance to personal titles.",
+    "Permission to display text on a screen and permission to publish it in an illustrated book can differ. The CBETA FAQ explicitly limits its Taishō authorization to digital distribution, and BDK America describes free saving and printing of its dBET PDFs for personal use."
+  ],
+  "handling_urls": [
+    "https://fpmt.org/edu-news/showing-respect-to-holy-objects/",
+    "https://www.lamayeshe.com/article/proper-respect-dharma-texts-video",
+    "https://www.lamayeshe.com/sites/default/files/pup_kopan_24_vol_1.pdf#page=143",
+    "https://cdn.amaravati.org/wp-content/uploads/2017/08/11/Roots__Currents-web.pdf#page=143",
+    "https://84000.co/translation/toh21.pdf",
+    "https://cbeta.org/en/faq",
+    "https://www.bdkamerica.org/free-pdf/"
+  ],
+  "translation": [
+    "Bhikkhu Sujato's Pāli translation project sets out goals of plain, accessible English, consistent terminology and fidelity to the Pāli. Bilara publishes root and translated passages with corresponding segment identifiers. No cross-tradition requirement for the label 'translation of the meanings' was found.",
+    "84000's editorial account describes checking the source witnesses and consulting colophons that can identify Indian and Tibetan translation teams. Its Heart Sūtra introduction distinguishes multiple recensions and explains substantive differences, including the title, mantra and setting. Sōtō Zen publishes an English translation for its own liturgical services.",
+    "CBETA identifies its digital source editions and asks that version and use notices accompany redistributed material. 84000's draft terms require attribution to 84000 and express permission for such changes as publishing excerpts or omitting footnotes. These are publisher terms."
+  ],
+  "translation_urls": [
+    "https://suttacentral.net/general-guide-sujato?lang=en",
+    "https://github.com/suttacentral/bilara-data/blob/published/README.md?plain=1",
+    "https://github.com/suttacentral/bilara-data/blob/published/_publication.json",
+    "https://84000.co/post/after-the-translation",
+    "https://84000.co/translation/toh21.pdf",
+    "https://www.sotozen.com/eng/practice/sutra/scriptures.html",
+    "https://cbeta.org/copyright",
+    "https://www.84000.co/documents/terms-of-use"
+  ],
+  "secondary_texts": [
+    "Theravāda: Amaravati's chanting book includes canonical texts such as the Mettā Sutta alongside service texts for requesting precepts and sharing merit. For a canonical passage, record the collection and identifier, edition and translator. For a service text, credit the chant book, community and version, and record any canonical passage it incorporates. Bodhipaksa documents popular sayings misattributed to the Buddha.",
+    "East Asian Mahāyāna: the Sōtō Zen liturgy introduction distinguishes canonical sūtras and other forms and functions of liturgical writing. BCA uses gatha for congregational songs. Credit a hymn's credited lyricist, composer or compiler where known, together with the service book or recording. The genre label alone cannot identify a quotation as scripture.",
+    "Tibetan Vajrayāna: 84000 distinguishes Kangyur texts regarded as Buddha-word, which can include approved disciples' speech, from Tengyur translated treatises and commentaries. For an individually authored prayer, record the author, translator and lineage or collection. For example, FPMT credits Lama Chopa to Panchen Losang Chokyi Gyaltsen. FPMT welcomes participation in that puja and restricts study of the practice and commentaries to people with a highest yoga tantra initiation.",
+    "No shared grading scheme for sayings, prayers and hymns was found. The institutions identify material by canon, textual genre, attribution, liturgical use or eligibility to study it."
+  ],
+  "secondary_texts_urls": [
+    "https://amaravati.org/teachings/chanting/",
+    "https://www.lionsroar.com/i-cant-believe-its-not-buddha/",
+    "https://www.sotozen.com/eng/practice/sutra/pdf/04/About_Soto_Zen_Liturgy.pdf#page=1",
+    "https://www.buddhistchurchesofamerica.org/music",
+    "https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur",
+    "https://fpmt.org/education/prayers-and-practice-materials/lama-chopa/",
+    "https://www.lotsawahouse.org/about/restricted-texts-policy"
+  ],
+  "calendar": {
+    "system": "Calendar rules are community-specific. The Thai Theravāda examples use the Thai lunar calendar. Dharma Drum Mountain's Guanyin dates use the Chinese lunisolar calendar, while the modern Japanese Sōtō annual calendar gives fixed civil dates for its Flower Festival and Awakening Day. FPMT uses Tibetan calendar dates and draws on the Tibetan Medical and Astrological Institute calendar for its practice-day guidance. A temple's service may be scheduled on a different civil day from the observance.",
+    "festivals": [
+      {
+        "name": "Māgha Pūjā (Makha Bucha), Thai Theravāda",
+        "when": "Full moon of the third Thai lunar month in the standard reckoning. Use the local published calendar for a specific year's observance."
+      },
+      {
+        "name": "Vesākha Pūjā (Visakha Bucha), Thai Theravāda",
+        "when": "Full moon of the sixth Thai lunar month in the standard reckoning. Use the local published calendar for a specific year's observance."
+      },
+      {
+        "name": "Āsāḷha Pūjā (Asanha Bucha), Thai Theravāda",
+        "when": "Full moon of the eighth Thai lunar month in the standard reckoning. Use the local published calendar for a specific year's observance."
+      },
+      {
+        "name": "Flower Festival (Hana-matsuri), Japanese Sōtō Zen",
+        "when": "April 8 in the modern Japanese Sōtō annual calendar."
+      },
+      {
+        "name": "Buddha's Awakening Day (Jōdō-e), Japanese Sōtō Zen",
+        "when": "December 8 in modern Japan. The Sōtō glossary gives the eighth day of the twelfth lunar month as the older East Asian reckoning."
+      },
+      {
+        "name": "Guanyin observances, Dharma Drum Mountain Chan",
+        "when": "The 19th day of Chinese lunar months 2, 6 and 9 for Guanyin's birth, awakening and renunciation, respectively."
+      },
+      {
+        "name": "Losar and Chotrul Duchen, Tibetan Vajrayāna",
+        "when": "Losar begins on day 1 of Tibetan month 1. The Fifteen Days of Miracles run through day 15, Chotrul Duchen."
+      },
+      {
+        "name": "Saka Dawa Duchen, Tibetan Vajrayāna",
+        "when": "Day 15 of Tibetan month 4."
+      }
+    ],
+    "daily_prayers": [
+      {
+        "name": "Morning and evening recitations, Amaravati Theravāda",
+        "time": "Morning and evening in the monastery's routine. Amaravati publishes distinct chanting sections for the two services."
+      },
+      {
+        "name": "Morning and evening recitations, Dharma Drum Mountain Chan",
+        "time": "At dawn for the morning service, with the evening recitation later in the monastic routine. Dharma Drum Mountain lists the Great Compassion Dhāraṇī among morning texts and the Amitābha Sūtra among evening texts. Its lay guidance suggests a regular daily period."
+      },
+      {
+        "name": "Bodhicitta motivation, Lama Zopa Rinpoche's Tibetan Vajrayāna guidance",
+        "time": "At the start of the day and before formal morning practice. This is timing guidance from FPMT's teacher, with no fixed clock hour."
+      }
+    ],
+    "urls": [
+      "https://region2.prd.go.th/th/file/get/file/20230926fe893a2304b009366ed37ab7aed8e2e1154021.pdf#page=18",
+      "https://www.watchongsamaesarn.com/en/makhabucha",
+      "https://www.sotozen.com/eng/practice/event/index.html",
+      "https://www.sotozen.com/eng/library/glossary/individual.html?key=awakening_day_sesshin",
+      "https://www.dharmadrum.org/portal_d8_cnt_page.php?cnt_id=48&folder_id=24&up_page=1",
+      "https://fpmt.org/media/resources/dharma-dates/dates-explained/",
+      "https://fpmt.org/edu-news/losar-and-15-days-of-miracles-a-powerful-opportunity-for-practice/",
+      "https://fpmt.org/teachers/zopa/advice/practice-on-the-four-great-holy-days/",
+      "https://amaravati.org/teachings/chanting/",
+      "https://ddmenglish.ddm.org.tw/portal_d8_cnt_page.php?cnt_id=138&folder_id=40&up_page=1",
+      "https://ddmenglish.ddm.org.tw/portal_d8_cnt_page.php?cnt_id=55&folder_id=26&up_page=1",
+      "https://fpmt.org/mandala/archives/mandala-issues-for-2002/september/start-the-day-right/"
+    ]
+  },
+  "groupings": [
+    "Canonical discourses and verse, including Pāli Nikāya suttas such as MN 10, the Lotus Sūtra and the Heart Sūtra in its different recensions.",
+    "Discipline and precepts, including the Vinaya, taking the Five Precepts, and liturgies for requesting precepts.",
+    "Systematic teachings and commentaries, including Theravāda Abhidhamma, Tengyur treatises, and named commentaries on the Heart Sūtra.",
+    "Daily liturgy and recollection, including refuge in Buddha, Dharma and Saṅgha, Amaravati's morning and evening recitations, and Dharma Drum Mountain's morning and evening services.",
+    "Praise, aspiration, repentance and dedication, including the Twenty-One Praises to Tārā, Shin gathas, the Chan Great Repentance Text and Theravāda sharing of merit.",
+    "Protective recitations, mantras and dhāraṇīs, including the Theravāda Mettā Sutta in protective chanting, the Great Compassion Dhāraṇī and the Uṣṇīṣavijayā Dhāraṇī.",
+    "Tantras and lineage practice manuals, including Kangyur tantras and Tibetan guru-yoga liturgies, with any reading, practice and sharing conditions recorded for each text.",
+    "Festival and life-event liturgies, including Vesak observances, Hana-matsuri, Tibetan Great Prayer Festival recitations and memorial chanting."
+  ],
+  "groupings_urls": [
+    "https://suttacentral.net/introduction",
+    "https://tipitaka.org/index.html",
+    "https://amaravati.org/teachings/chanting/",
+    "https://cdn.amaravati.org/wp-content/uploads/2014/09/Rituals-and-Observances-Ajahn-Sucitto-and-Candasiri.pdf#page=27",
+    "https://www.sotozen.com/eng/practice/event/index.html",
+    "https://www.buddhistchurchesofamerica.org/music",
+    "https://ddmenglish.ddm.org.tw/portal_d8_cnt_page.php?cnt_id=138&folder_id=40&up_page=1",
+    "https://www.84000.co/curated-collection/texts-for-recitation",
+    "https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur",
+    "https://fpmt.org/education/prayers-and-practice-materials/lama-chopa/"
+  ],
+  "common_ai_mistakes": [
+    "Fabricating a plausible-sounding Buddha quotation or attaching a real sutta number to paraphrased or invented lines. Bodhipaksa documents circulating misattributions, and a 2026 study of Buddhist AI distinguishes inaccurate generated quotations from synthetic content presented with borrowed religious authority.",
+    "Blending a short Chinese Heart Sūtra with a longer Tibetan recension, then giving the hybrid a single edition identifier. A missing or added narrative frame, mantra variant or colophon can reveal the mix.",
+    "Mislabelling a Pure Land image of Amitābha as the historical Buddha Śākyamuni, or promoting a small Amitābha figure in Avalokiteśvara's headdress to the identity of the whole figure. These are concrete checks against the Met's identifications.",
+    "Changing a mudrā, the number or arrangement of arms or held implements, or the identity of attendants when generating a new illustration. Compare the intended iconographic form with a dated reference from that tradition.",
+    "Generating decorative pseudo-Tibetan or pseudo-Pāli in captions, or using a voice that drops Pāli vowel length or retroflex consonants. Compare the overlay with the publisher's Unicode text and the recording with a tradition-specific human reading, such as the examples Amaravati provides.",
+    "Copying a Japanese fixed civil date to every Buddhist calendar, or treating the Thai and Tibetan lunar month numbers as interchangeable. The cited calendars give different rules.",
+    "Presenting an AI voice styled after a named teacher as that teacher's recorded recitation, or treating generated audio from an initiation-restricted manual as an authorized reading transmission."
+  ],
+  "common_ai_mistakes_urls": [
+    "https://www.lionsroar.com/i-cant-believe-its-not-buddha/",
+    "https://www.mdpi.com/2077-1444/17/9/1069",
+    "https://84000.co/translation/toh21.pdf",
+    "https://cbetaonline.dila.edu.tw/zh/T0251",
+    "https://www.metmuseum.org/it/primer/buddhism",
+    "https://www.metmuseum.org/zh/audio-guide/7992",
+    "https://amaravati.org/teachings/chanting/",
+    "https://www.sotozen.com/eng/practice/event/index.html",
+    "https://region2.prd.go.th/th/file/get/file/20230926fe893a2304b009366ed37ab7aed8e2e1154021.pdf#page=18",
+    "https://fpmt.org/teachers/zopa/advice/practice-on-the-four-great-holy-days/",
+    "https://www.lotsawahouse.org/about/restricted-texts-policy"
+  ],
+  "ask_a_person": [
+    "Ask a monastic or liturgy leader from the intended Theravāda, Zen, Chan or Shin community which text and pronunciation they use, whether synthetic narration is suitable for the intended devotional setting, and which music, if any, fits their practice.",
+    "Ask the relevant Vajrayāna lineage holder whether the particular text, mantra, image or ritual instructions can be shown, read aloud or published, and whether empowerment, reading transmission or oral instruction is expected for the proposed use.",
+    "Ask a temple's iconography specialist or a trained lineage artist to check the identity, gesture, implements, attendants and framing of a new image intended for devotional use. Ask the host temple about filming its altar and ceremonies.",
+    "Ask the relevant congregation how to credit its liturgy and name or address its teachers, how it handles damaged printed pages, and which civil date and time it actually uses for an observance.",
+    "Ask a translator or textual scholar in the community to verify a disputed attribution, a selected recension or a newly translated public caption. Ask the publisher or rights holder about an adaptation, an illustrated print edition or an audio use that the licence terms do not expressly cover."
+  ],
+  "ask_a_person_urls": [
+    "https://amaravati.org/teachings/chanting/",
+    "https://www.buddhistchurchesofamerica.org/chanting",
+    "https://cbeta.org/en/faq",
+    "https://www.lotsawahouse.org/about/restricted-texts-policy",
+    "https://read.84000.co/data/toh431_84000-the-tantra-of-candamaharosana.pdf#page=3",
+    "https://fpmt.org/edu-news/showing-respect-to-holy-objects/",
+    "https://www.sotozen.com/eng/practice/event/index.html",
+    "https://84000.co/translation/toh21.pdf",
+    "https://www.84000.co/documents/terms-of-use",
+    "https://www.bdkamerica.org/free-pdf/"
+  ]
+}

@@ -1,0 +1,27 @@
+# Schools differ widely; make one library for one school. Sources: docs/research/buddhist.json
+name = "Buddhist"
+[respect]
+rules = ["Give the text number and edition with every quotation; never invent a saying of the Buddha.", "Do not mix the short and long Heart Sutra or texts of different schools.", "Keep texts and images of the Dharma away from feet, seats and packaging.", "Some translators ask that their work not be used with AI; read each translator's own request."]
+[library]
+kinds = ["chant", "sutta", "verse", "mantra", "aspiration", "story", "article"]
+priority = ["chant", "verse", "sutta", "mantra", "aspiration", "story", "article"]
+groups = [ { name = "Daily chants", figures = ["daily chants"] }, { name = "Discourses", figures = ["suttas"] }, { name = "Verses", figures = ["dhammapada"] }, { name = "The path", figures = ["precepts", "meditation"] }, { name = "Holy days", figures = ["vesak"] } ]
+[sources]
+agreement = 0.98
+[meaning]
+mode = "published"
+[pictures]
+mode = "no_living_beings"      # "figures" after a teacher agrees; then check hand gestures and objects
+never_show = []
+check = ["Check the hand gesture, seat, objects and attendants for the named Buddha.", "No invented Tibetan, Pali or Chinese writing."]
+[recitation]
+mode = "human_only"
+[look]
+accent = "#7a4a12"
+glow = "#e9b949"
+night = "#1d1408"
+[day]
+stops = [ { time = "06:00", name = "Morning chanting", kinds = ["chant", "verse"] }, { time = "19:00", name = "Evening chanting", kinds = ["chant", "sutta"] } ]
+[[festivals]]
+name = "Vesak"
+when = "date differs by country and school"

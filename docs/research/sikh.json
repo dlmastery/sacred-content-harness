@@ -1,0 +1,212 @@
+{
+  "text_editions": [
+    {
+      "name": "Shabad OS Database, Sri Guru Granth Sahib Ji from SGPC's Shabadaarth",
+      "language": "Original Gurbani in Unicode Gurmukhi, a script used for multiple source languages and registers",
+      "url": "https://github.com/shabados/database/releases",
+      "licence": "Public Domain Mark for the original Gurbani data. Shabad OS states that the original's honour and reputation must be maintained and forbids derogatory distortion or mutilation. Code and other source layers have their own terms.",
+      "may_be_changed": true,
+      "note": "Full 1,430-ang text in structured database releases. Pin the release and select the original Gurmukhi layer. True refers to digital processing and faithful representation, with Shabad OS's stated limits on distortion. Source and rights notes: https://www.shabados.com/docs/database/sources/"
+    },
+    {
+      "name": "BaniDB Alliance, Khalis Foundation Gurbani API v2",
+      "language": "Original Unicode Gurmukhi with transliteration and translations including English",
+      "url": "https://api.banidb.com/v2/api-docs/",
+      "licence": "API data is under NPOSL-3.0 subordinate to BaniDB's Terms of Service. The terms require use of the whole dataset unless given written permission, written acknowledgement and logo, updates at least every 90 days for database copies, and monthly corrections or votes (20) or a payment alternative ($15 monthly or $150 annually). They require written permission for modification and restrict content use. https://www.banidb.com/tos/",
+      "may_be_changed": false,
+      "note": "Full scripture database with an Ang API documented by the maintainers. The API provides programmatic access. The terms are material for an excerpt-only devotional product. https://www.banidb.com/about-us/"
+    },
+    {
+      "name": "Gurbanifiles, Guru Granth Sahib with Sant Singh Khalsa's English translation",
+      "language": "Original Gurmukhi and English translation, with Roman transliteration available separately",
+      "url": "https://www.gurbanifiles.net/translations/",
+      "licence": "Kulbir Singh Thind requires express advance written permission for Internet or commercial projects using the files and directs users of the English translation to obtain Sant Singh Khalsa's permission as well.",
+      "may_be_changed": false,
+      "note": "Complete Unicode sentence-by-sentence Word download can be parsed offline. False means permission to modify and republish was not established. The digitizer's notice takes precedence for these downloads over third-party public-domain labels. https://www.gurbanifiles.net/"
+    },
+    {
+      "name": "SikhNet Gurmukhi Guru Granth Sahib PDF, Wikimedia Commons copy",
+      "language": "Original Gurmukhi",
+      "url": "https://commons.wikimedia.org/wiki/File:Guru_Granth_Sahib_Ji.pdf",
+      "licence": "Wikimedia Commons applies Public Domain Mark 1.0 and identifies the edition as public domain in its country of origin, in life-plus-70-or-less jurisdictions and in the United States, with no known copyright or neighbouring-rights restrictions.",
+      "may_be_changed": true,
+      "note": "All 1,430 angs. Use PDF extraction or Gurmukhi OCR tested against the visible pages. True covers digital conversion and other uses within the stated rights status, with religious handling and accuracy treated separately."
+    },
+    {
+      "name": "Max Arthur Macauliffe, The Sikh Religion, vol. 1 (Clarendon Press, 1909)",
+      "language": "English translation",
+      "url": "https://acuity.institute/library/atlas-sikh-sikh-religion-macauliffe-v1-archive/",
+      "licence": "The edition record identifies the 1909 text as U.S. public domain, with no copyright permission required there to reuse or adapt the historical text.",
+      "may_be_changed": true,
+      "note": "Freely reusable English selections, including Japji, the early scriptural prayers and other hymns. Full-text OCR is available. Use only the translated passages and check against scans because the book interleaves translations and narrative. Holymap aligns the prayers on angs 1–13 with Gurmukhi. https://holymap.app/library/guru-granth-sahib"
+    },
+    {
+      "name": "Ernst Trumpp, The Ādi-Granth (1877)",
+      "language": "English translation with Gurmukhi samples",
+      "url": "https://archive.org/details/cu31924023913217",
+      "licence": "The 1877 edition is marked public domain in its country of origin and the United States, and in jurisdictions with a term of life plus 100 years or less. https://commons.wikimedia.org/wiki/File:The_di_Granth_-_or,_The_holy_scriptures_of_the_Sikhs_(IA_digranthorholysc00trumuoft).pdf",
+      "may_be_changed": true,
+      "note": "Historic partial translation. OCR is machine-readable and needs proofreading. Scholar Nirvikar Singh describes the translation as partial and documents Trumpp's disparaging framing and Sikh efforts to produce an alternative. These public-domain English editions provide selections. A freely reusable complete English translation was not verified. https://pustakalaya-org.github.io/rare-epics-2/rare-epics-2/lib-in-gov-ignca-13852-text/index.html https://www.jcrt.org/archives/22.2/Singh.pdf#page=13"
+    }
+  ],
+  "second_sources": [
+    {
+      "name": "Sri Granth, full ang-by-ang parallel browser with Gurmukhi and multiple translation views",
+      "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1"
+    },
+    {
+      "name": "Professor Sahib Singh's Sri Guru Granth Darpan, Gurmukhi and Punjabi commentary by ang",
+      "url": "https://www.gurugranthdarpan.net/0001.html"
+    },
+    {
+      "name": "SGPC edition of Manmohan Singh's English and Punjabi translation, volume 1. The publisher reserves reproduction rights except original Gurbani and brief review quotations.",
+      "url": "https://gurmatveechar.com/books/English_Books/Sri_Guru_Granth_Sahib_Translation/SGPC/Sri.Guru.Granth.Sahib.English.And.Punjabi.Translation.by.SGPC.01.%28GurmatVeechar.com%29.pdf#page=3"
+    },
+    {
+      "name": "SGPC Sri Darbar Sahib Hukamnama archive, useful for matching published excerpts to their ang and full hymn",
+      "url": "https://hs.sgpc.net/index.php/hsarchivehukamnama.php"
+    },
+    {
+      "name": "Sikh Research Institute's Guru Granth Sahib Project, independent translations and commentary for published compositions",
+      "url": "https://gurugranthsahib.io/"
+    }
+  ],
+  "pictures": {
+    "never_show": [
+      "SGPC's directive implementing the five Sikh high priests' 28 December 2025 decision prohibits visual and audiovisual portrayals of the Sikh Gurus, their families, the four Sahibzade, early Sikh warriors and martyrs, and Sri Guru Granth Sahib Ji. It expressly includes films, documentaries, animation, AI video and digitally altered imagery. It also lists Sikh rites, maryada, symbols and sacred practices, and dramatized Sikh history that violates Sikh principles.",
+      "SGPC's Sikh Rehat Maryada, Article V, forbids installing statues or idols inside gurdwaras and bowing to pictures of the Gurus or elders. The Royal Collection's account describes the Creator as indefinable. A human portrait of Waheguru would misrepresent that teaching. Australian Sikh Civil Rights objects to using ੴ as packaging, promotional merchandise or casual clothing decoration."
+    ],
+    "disputed": [
+      "Historical Guru portraits exist. The Royal Collection Trust catalogues a Sikh court painting of Guru Nanak; SikhMuseum documents a British Library Janamsakhi with paintings of Guru Nanak and Bhai Mardana. Basics of Sikhi has published a Vaisakhi animation that uses still artistic interpretations of Guru Gobind Singh. Those examples document practice, while the later SGPC directive expressly encompasses visual portrayals and gives no general still-image exception. Seek the relevant authority's reading for archival reproductions, illustrated books and website images.",
+      "SGPC's 2022 resolution records that congregations praised the film Chaar Sahibzaade but raised objections to later productions, including Daastaan-e-Sirhind. The committee then resolved to ban films involving the Gurus or their family members."
+    ],
+    "usually_accepted": [
+      "The Sikh Coalition uses documentary photographs of ordinary people doing seva, such as community volunteers sweeping and washing dishes. Architecture, landscapes and comparable everyday service scenes can illustrate a setting without staging a Guru, saroop or sacred rite.",
+      "Australian Sikh Civil Rights describes ੴ in scripture and devotional prayer books as a customary use. SGPC's media directive separately includes sacred symbols, so use in devotional print gives no automatic permission for a film treatment."
+    ],
+    "urls": [
+      "https://hs.sgpc.net/film_%26_ai_directive.php",
+      "https://sgpc.net/wp-content/uploads/2023/01/Resolution-about-Animation-Movies.pdf#page=1",
+      "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=27",
+      "https://www.rct.uk/collection/publications/eastern-encounters/gaurauu-naanaka-guru-nanak-the-first-sikh-guru",
+      "https://www.sikhmuseum.com/words/manuscripts/manuscript3.html",
+      "https://www.basicsofsikhi.com/video-categories/animation",
+      "https://ascr.com.au/other-sikh-items-of-significance",
+      "https://www.sikhcoalition.org/wp-content/uploads/2023/10/Short-Summary-Document-of-the-Law-Enforcement-Guide.pdf#page=8",
+      "https://www.sikhcoalition.org/wp-content/uploads/2018/08/Sikhism-educator-guide.pdf#page=15"
+    ]
+  },
+  "recitation": {
+    "synthetic_voice": "No ruling found specifically on machine voices reading verified Gurbani. SGPC Articles VI and VII reserve congregational kirtan and reading from the Guru Granth Sahib for others to Sikhs, while allowing anyone to read privately. Article IX describes an Akhand Paath with readers and listeners and requires clear recitation. The film directive covers AI portrayals and imitation in visual or audiovisual material. UNITED SIKHS UK reports that Akal Takht Jathedar Giani Kuldip Singh Gargajj addressed fabricated AI Gurbani and proposed authoritative digital resources. Those sources do not settle neutral text-to-speech for private accessibility or devotional media.",
+    "music_with_scripture": "SGPC Article VI defines congregational kirtan as sung scripture in traditional musical measures, also recognizes singing to rhythmic folk tunes, and requires a refrain to come from the hymn. Article VII calls for one activity at a time during the congregation, including kirtan or scripture reading. SikhNet separately publishes a human-read English translation with quiet background music for personal listening. That production documents an English listening practice, while the SGPC rules describe congregational worship.",
+    "urls": [
+      "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=29",
+      "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=30",
+      "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=32",
+      "https://hs.sgpc.net/film_%26_ai_directive.php",
+      "https://unitedsikhs-uk.org/2026/11/02/akal-takht-steps-in-as-ai-distorts-gurbani/",
+      "https://play.sikhnet.com/radio/akhandpath-english",
+      "https://sikhnet.com/files/SikhNet-Annual-Reports-PDFs/SikhNet-Annual-Report-2019.pdf#page=5"
+    ]
+  },
+  "handling": [
+    "SGPC Articles V and VIII treat the installed Guru Granth Sahib as the living Guru. They prescribe a raised seat with clean coverings and canopy, Ardas for moving or opening the volume, covering the head and removing shoes in the congregation, and, where possible, a dedicated place for installation at home. https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=27",
+    "World Sikh Organization of Canada says a gutka is customarily wrapped, handled with clean hands and kept in a clean, elevated place away from floors and washrooms and above other books. Sikh Dharma International also calls for covered heads and freshly washed hands when handling printed Gurbani volumes. https://assets.nationbuilder.com/worldsikh/pages/2561/attachments/original/1590066717/20_05_20_wso_healthcare_manual.pdf?1590066717=#page=4 https://www.sikhdharma.org/protocols-for-handling-a-multi-volume-siri-guru-granth-sahib/",
+    "Australian Sikh Civil Rights considers printing ੴ on disposable flyers or packaging disrespectful because the printed words can be stepped on or discarded. The Singh Sabha's published Damdami Taksal guidance specifies careful repair of torn prayer books and respectful handling of digital reading devices. For older materials, Gurmat Poonji asks for preservation of historic gutkas and pothis and refers worn saroops to qualified Sikh authorities. https://ascr.com.au/other-sikh-items-of-significance https://ww.thesinghsabha.org/gurbani-adab.php https://www.gurmatpoonji.com/",
+    "Waheguru is a common name for the One, and the Sikh Coalition notes that Gurbani uses multiple divine names. SGPC's code prescribes repeating Waheguru in early-morning meditation. Respectful editorial address is exemplified by SGPC's 'Sri Guru Granth Sahib Ji' and 'Sri Guru Gobind Singh Sahib Ji'. Ji follows the name or title as a courtesy, and source quotations preserve their own forms. https://www.sikhcoalition.org/wp-content/uploads/2016/12/Gurdwara-Open-House-Toolkit-2025.pdf#page=16 https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=21 https://hs.sgpc.net/upcoming/calendar.php",
+    "SGPC Article XI allows an entire reading to end with Mundavani or Raagmala according to local tradition and requires Raagmala in a printed or written complete copy. Akhand Kirtani Jatha says Raagmala is outside Gurbani and ends at Mundavani. Damdami Taksal says Raagmala is Gurbani. https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=33 https://new.akj.org/faq.php https://www.damdamitaksal.com/component/content/article?id=94%3Arehat-maryada"
+  ],
+  "translation": [
+    "SikhRI's Guru Granth Sahib Project presents the original alongside distinct layers of literal translation, interpretive transcreation and commentary. Calling an English layer a translation or interpretation of the meaning follows that distinction. The project reserves reproduction and adaptation rights and requests source and author attribution under its terms. https://sikhri.org/news/guru-granth-sahib-project-press-release https://gurugranthsahib.io/info/english/copyright",
+    "SikhNet describes translated or divided volumes as receiving the respect of prayer books under its account of SGPC practice. Sikh Dharma International says a translated multivolume set can be used for an English Akhand Paath and recommends the full installation protocol when it is installed as Guru. https://sikhnet.com/pages/respecting-printed-shabad-guru https://www.sikhdharma.org/protocols-for-handling-a-multi-volume-siri-guru-granth-sahib/",
+    "Shabad OS says digital transcription should follow its published source and cites editions when making corrections. Keep the Gurmukhi source, ang, composition and named translator intelligible in the citation. Mark Roman transliteration, translation and commentary by their respective roles. https://www.shabados.com/docs/database/sources/ https://gurugranthsahib.io/info/english/copyright"
+  ],
+  "secondary_texts": [
+    "SGPC Articles VI and XIII distinguish compositions suitable for congregational kirtan from sources for exposition. Article VI permits Guru Granth Sahib hymns and Guru Gobind Singh's hymns, and permits Bhai Gurdas and Bhai Nand Lal for elaboration. Article XIII also allows exposition of generally accepted Panthic or historically relevant works that agree with the Gurus' teachings. https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=29 https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=35",
+    "Dasam Granth is a distinct collection. Robin Rinehart documents contested authorship of portions including Charitropakhian. Kamalroop Singh and Gurinder Singh Mann describe Akali Nihangs venerating the full Dasam Granth on a par with the Adi Granth. SGPC's code prescribes specific compositions associated with the tenth Guru in daily prayer. Identify the composition and edition and indicate disputed attribution where applicable. https://academic.oup.com/book/9901?searchresult=1 https://academic.oup.com/book/10888?searchresult=1 https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=21",
+    "Ardas is the formal congregational and personal supplication. SGPC gives a model with parts adaptable to the occasion and preserves the opening composition and prescribed concluding phrases. Label Ardas as a liturgical prayer and give its version. https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=21",
+    "Identify Bhai Gurdas's Varan by vaar and pauri and Bhai Nand Lal's poetry by collection and poem. Identify a Janamsakhi episode as a narrative tradition and cite its named version or manuscript and folio or page. Shabad OS documents editions in its bibliography, and SikhMuseum identifies the manuscript and makers of the illustrated Janamsakhi it describes. Attribute an unverified saying to the source that actually reports it, with its uncertainty visible. https://www.shabados.com/docs/database/sources/ https://www.sikhmuseum.com/words/manuscripts/manuscript3.html https://unitedsikhs-uk.org/2026/11/02/akal-takht-steps-in-as-ai-distorts-gurbani/"
+  ],
+  "calendar": {
+    "system": "The solar Nanakshahi era counts from Guru Nanak's birth year. In the fixed solar scheme 1 Chet is 14 March. SGPC's current Panth calendar uses Nanakshahi month labels and retains movable observances based on Bikrami reckoning. The original solar reform associated with Pal Singh Purewal fixed many dates, while the American Sikh Council's published Mool Nanakshahi table fixes additional observances. Use the named calendar and the host congregation's schedule for the intended year.",
+    "festivals": [
+      {
+        "name": "Vaisakhi / Khalsa Sajna Divas",
+        "when": "1 Vaisakh, 14 April in the fixed Nanakshahi scheme and the date listed in SGPC's 558 event table. The Sikh Missionary Society UK also describes the Bikrami rule as the first day of Baisakh, falling around 13–14 April."
+      },
+      {
+        "name": "Parkash Gurpurab of Guru Nanak Sahib Ji",
+        "when": "Katik pooranmasi, the full moon of the Bikrami month of Katik, in the traditional observance used by SGPC. The American Sikh Council's Mool table uses fixed 1 Vaisakh, 14 April."
+      },
+      {
+        "name": "Hola Mohalla",
+        "when": "Traditionally begins the day after Holi at Anandpur Sahib, according to the Sikh Missionary Society UK. The American Sikh Council's Mool table puts it on fixed 1 Chet, 14 March."
+      },
+      {
+        "name": "Bandi Chhor Divas",
+        "when": "Coincides with Diwali in SGPC's calendar and the Sikh Missionary Society UK's account. The American Sikh Council's Mool table instead uses fixed 1 Phagan, 12 February."
+      },
+      {
+        "name": "Parkash Gurpurab of Guru Gobind Singh Sahib Ji",
+        "when": "The customary Bikrami rule is Poh sudi 7, the seventh day of the waxing fortnight of Poh. Purewal's solar scheme and the American Sikh Council's Mool table fix 23 Poh, 5 January. For the SGPC observance use its published annual entry."
+      },
+      {
+        "name": "Maghi at Sri Muktsar Sahib",
+        "when": "First day of Magh, as listed in SGPC's calendar."
+      }
+    ],
+    "daily_prayers": [
+      {
+        "name": "Naam simran with Waheguru",
+        "time": "Amrit vela before dawn. SGPC Article IV describes rising three hours before dawn."
+      },
+      {
+        "name": "Japji Sahib, Jaap Sahib and the ten Tav-Prasad Savaiye",
+        "time": "Morning in SGPC Article IV. Damdami Taksal's pre-dawn minimum for initiated Sikhs includes these three and adds Chaupai Sahib and Anand Sahib."
+      },
+      {
+        "name": "Sodar Rehras / Rehras Sahib",
+        "time": "Evening after sunset in SGPC Article IV. Damdami Taksal also requires evening Rehras and gives its own text boundaries."
+      },
+      {
+        "name": "Kirtan Sohila",
+        "time": "At night before going to sleep in both SGPC and Damdami Taksal practice."
+      },
+      {
+        "name": "Ardas",
+        "time": "At the conclusion of the morning and evening recitations in SGPC Article IV, and on other occasions according to the liturgy."
+      }
+    ],
+    "urls": [
+      "https://hs.sgpc.net/upcoming/calendar.php",
+      "https://www.sikhcoalition.org/about-sikhs/calendar/",
+      "https://www.harvardsikh.org/publications/recommended/nanakshahi-calendar",
+      "https://americansikhcouncil.org/wp-content/uploads/2018/01/nanakshahi-all-years.pdf#page=1",
+      "https://www.sikhmissionarysociety.org/sms/smspublications/Gurdwara%20-%20Discipline%20and%20Procedures.pdf#page=36",
+      "https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=21",
+      "https://www.damdamitaksal.com/component/content/article?id=94%3Arehat-maryada"
+    ]
+  },
+  "groupings": [
+    "Guru Granth Sahib Gurbani — shabads by raag and author, such as Guru Arjan's Sukhmani and the hymns of Bhagat Kabir and Sheikh Farid.",
+    "Daily Nitnem and remembrance — Japji Sahib, Jaap Sahib, Tav-Prasad Savaiye, Rehras Sahib, Kirtan Sohila and Naam simran, with version labels for different rehat traditions.",
+    "Congregational readings and music — an archived Hukamnama with ang, Asa Ki Var kirtan, and Sehaj or Akhand Paath reading sequences.",
+    "Supplications and rites — Ardas, the four Laavan for Anand Karaj, and Anand Sahib for the conclusion of a service.",
+    "Dasam Granth compositions — Jaap Sahib, Benti Chaupai, and Shabad Hazare Patshahi 10, with links to their use in Nitnem or kirtan.",
+    "Interpretive and historical literature — Bhai Gurdas's Varan, Bhai Nand Lal's Ganj Nama, named Janamsakhis, and Sahib Singh's Guru Granth Darpan."
+  ],
+  "common_ai_mistakes": [
+    "Inventing plausible Punjabi verses or assigning a real line to the wrong ang or author. Jathedar Giani Kuldip Singh Gargajj publicly raised fabricated AI Gurbani. https://unitedsikhs-uk.org/2026/11/02/akal-takht-steps-in-as-ai-distorts-gurbani/",
+    "Generating pseudo-Gurmukhi, confusing ੴ with the Khanda emblem, dropping vowel signs or rahao markers, or interpreting Gurmukhi as the name of a single source language. Compare glyphs and headings against the source edition. https://www.shabados.com/docs/database/sources/ https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1",
+    "Merging Japji Sahib and Jaap Sahib, giving Rehras as one continuous Guru Granth Sahib passage, or treating the SGPC and Damdami Taksal prayer boundaries as identical. https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=21 https://www.damdamitaksal.com/component/content/article?id=94%3Arehat-maryada",
+    "Passing off a literal translation, paraphrase or Roman transliteration as the original. Flattening distinct divine names into a generated name or presenting one English interpretation as the sole wording. https://sikhri.org/news/guru-granth-sahib-project-press-release https://www.sikhcoalition.org/wp-content/uploads/2016/12/Gurdwara-Open-House-Toolkit-2025.pdf#page=16",
+    "Drawing a life-like Guru from a later painting, putting a human actor or synthetic likeness in the role of a Guru, depicting Guru Granth Sahib as an ordinary book on the floor, or putting worshippers in shoes with uncovered heads in the prayer hall. https://hs.sgpc.net/film_%26_ai_directive.php https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=27 https://www.rct.uk/collection/publications/eastern-encounters/gaurauu-naanaka-guru-nanak-the-first-sikh-guru",
+    "Treating every gurpurab as fixed on the Gregorian calendar, or treating Vaisakhi and Nanakshahi New Year as the same observance. https://hs.sgpc.net/upcoming/calendar.php https://americansikhcouncil.org/wp-content/uploads/2018/01/nanakshahi-all-years.pdf#page=1"
+  ],
+  "ask_a_person": [
+    "Ask a granthi or Gurmukhi scholar to check the source edition, complete hymn boundaries, author and ang, pronunciation and pauses, and to review the English meaning alongside the original. https://www.sikhcoalition.org/wp-content/uploads/2016/12/Gurdwara-Open-House-Toolkit-2025.pdf#page=16 https://www.shabados.com/docs/database/sources/",
+    "Ask the host gurdwara and, for the scope of the 2025 directive, SGPC or Sri Akal Takht Sahib about archival portraits, portal imagery, filming locations, restricted subjects, and use of sacred symbols. https://hs.sgpc.net/film_%26_ai_directive.php https://hs.sgpc.net/sgpc-contacts.php",
+    "Ask the host granthi or ragi whether a proposed synthetic voice, excerpt, music arrangement or ambience suits private study, a devotional video or congregational use, and what a service should call it. https://sgpc.net/wp-content/uploads/2025/06/Sikh-Rehat-Maryada-English-n.pdf#page=29 https://unitedsikhs-uk.org/2026/11/02/akal-takht-steps-in-as-ai-distorts-gurbani/",
+    "Ask the host community which calendar and Nitnem version it follows, whether a complete reading ends with Raagmala, and how it wants loose proofs, damaged prints, gutkas or an old saroop handled. https://hs.sgpc.net/upcoming/calendar.php https://www.damdamitaksal.com/component/content/article?id=94%3Arehat-maryada https://new.akj.org/faq.php https://www.gurmatpoonji.com/ For a proposed printed complete saroop, ask SGPC about its current production and registration practice. https://new.sgpc.net/qr-code-to-be-printed-on-holy-saroops-from-now-onwards-harjinder-singh-dhami/"
+  ]
+}

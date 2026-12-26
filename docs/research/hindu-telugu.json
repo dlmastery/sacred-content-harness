@@ -1,0 +1,38 @@
+{
+ "note": "Settled while building one real library, 24 to 26 December 2026. Read each site's own robots file and terms again before use.",
+ "text_editions": [
+  {
+   "name": "Stotra Samhita",
+   "url": "https://stotrasamhita.github.io/",
+   "licence": "none stated; its about page invites forks and corrections"
+  },
+  {
+   "name": "Sanskrit Wikisource",
+   "url": "https://sa.wikisource.org/",
+   "licence": "CC BY-SA, as stated in the footer"
+  },
+  {
+   "name": "Adyatithi festival almanac",
+   "url": "https://github.com/jyotisham/adyatithi",
+   "licence": "MIT"
+  }
+ ],
+ "blocked": [
+  {
+   "site": "vignanam.org",
+   "why": "its robots file names an AI agent as not allowed"
+  },
+  {
+   "site": "sanatan.org",
+   "why": "its terms of use forbid bots, and copying without written permission"
+  }
+ ],
+ "owner_decision": "In the original library the owner accepted two collections without a second source. That was the owner's choice for that library, so it is not a default here.",
+ "common_ai_mistakes": [
+  "an extra arm behind a raised one",
+  "a moustache on Rama's brother Lakshmana",
+  "a Vaishnava forehead mark on a goddess",
+  "a boar avatar drawn with an elephant's trunk",
+  "a list of 108 names filled from another list"
+ ]
+}

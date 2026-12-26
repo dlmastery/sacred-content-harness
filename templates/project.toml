@@ -1,0 +1,26 @@
+title = "@TITLE@"
+tradition = "@TRADITION@"
+# languages = ["en"]            # leave out to use the tradition's own
+# more_figures = ["name"]       # subjects not in the tradition's groups
+approved_voice = ""              # fill in only after the owner has listened to a sample and said yes
+
+# Where finished work goes, in order of importance. first = true means the website shows an item once it is here.
+[[destinations]]
+name = "website"
+first = true
+
+# Models that do the heavy writing. The writer and the reviewer must be different.
+# The command gets {task} (a file to read) and {out} (the only folder it may write in, where it leaves out.json).
+# [models.writer]
+# name = "gemini-medium"
+# command = ["python3", "{root}/tools/acp.py", "{task}", "{out}", "MODEL-ID", "agy", "acp"]
+# [models.reviewer]
+# name = "gpt"
+# command = ["python3", "{root}/tools/acp.py", "{task}", "{out}", "MODEL-ID", "codex-acp"]
+
+# [voice]
+# command = ["python3", "my_voice.py", "{text}", "{out}"]
+
+# Change any tradition setting here, for example after asking your own teacher:
+# [override.pictures]
+# mode = "figures"

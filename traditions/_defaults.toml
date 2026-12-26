@@ -1,0 +1,77 @@
+# The careful starting point. A tradition file changes only what is different.
+# Leaving a setting out is always the strict choice.
+name = "Unnamed tradition"
+
+[respect]
+rules = ["Copy the sacred text; never write, repair or complete it from memory.", "Describe beliefs in the tradition's own words, without judging or comparing religions.", "Never promise cures, wealth or results."]
+
+[library]
+kinds = ["verse", "prayer", "hymn", "names", "saying", "story", "article"]
+priority = ["prayer", "hymn", "names", "verse", "saying", "story", "article"]   # made in this order
+groups = []            # up to 10 doors on the first page: { name, name_local, figures = [] }
+most_in_a_list = 10    # nothing on a page shows more than this at one level
+
+[sources]
+minimum = 2            # different websites or books that must agree
+agreement = 0.97
+compare = "loose"      # "exact" = same letters and marks
+exact = false          # true: letter for letter, only from a canonical edition, stored with a fingerprint
+exact_kinds = []       # the kinds this applies to; empty = all
+canonical_editions = {}   # edition name -> the publisher's own sites
+trusted_alone = []     # sites the owner has accepted; no second source needed
+never_use = []         # sites that refuse automated reading
+reference_required = true
+grading_required_for = []
+
+[meaning]
+mode = "published"     # "written" = a model writes, another reviews. "published" = only a named published translation
+languages = ["en"]
+script_share = 0.80
+never_say = ["guaranteed", "miracle cure", "cures", "will make you rich", "instantly solves"]
+examples = []          # real mistakes reviewers found: { text, good, wrong, why }
+
+[pictures]
+mode = "no_living_beings"   # "figures" | "no_living_beings" | "text_only"
+never_show = ["God"]
+independent_checks = 1
+rules = ["No lettering, signature or name plate inside a painting.", "Every hand has five fingers; count arms, legs, heads and held objects.", "Show the whole painting; never crop it."]
+check = ["Count and state arms, hands, fingers, legs and heads.", "Check every held object, garment and companion against two references.", "Look for false lettering, fused objects and anything disrespectful."]
+[pictures.marks]       # figure -> what must be seen
+
+[recitation]
+mode = "human_only"    # "human_only" | "approved_synthetic" | "none"
+music_with_sacred_text = false
+spoken_meaning = "synthetic_allowed"
+
+[films]
+make = true
+short_max_seconds = 180
+long_max_seconds = 1500
+any_length_kinds = []
+
+[books]
+make = true
+parts = ["cover", "text", "meaning", "practice", "source"]
+
+[people]
+community_questions = true                  # a person of the community answered the set-up questions
+learned_reader = true                       # a learned person approves the texts, per series
+approve_before_publishing = ["texts", "pictures", "voice"]
+
+[look]
+ink = "#2a1a10"
+paper = "#fbf3e0"
+accent = "#8a1c2b"
+glow = "#f2b134"
+night = "#1a0d14"
+title_font = "Georgia, 'Times New Roman', serif"
+direction = "ltr"
+script_font = "serif"
+
+[day]                  # the daily practice page: { time = "HH:MM", name, about, kinds = [] }
+stops = []
+note = ""              # shown to visitors under the day
+[[festivals]]
+name = "Add your festivals"
+when = "rule for the date, checked every year with a published calendar"
+figures = []

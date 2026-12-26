@@ -1,0 +1,38 @@
+# Practice differs between churches. Set [pictures] for your own church. Sources: docs/research/christian.json
+name = "Christian"
+[respect]
+rules = ["Quote one named translation at a time; never blend two and call it a quotation.", "Give book, chapter, verse and edition with every quotation.", "Never invent a saying of a saint or a historic prayer.", "Say which church a prayer, feast or practice belongs to."]
+[library]
+kinds = ["psalm", "prayer", "gospel reading", "verse", "hymn", "creed", "story", "article"]
+priority = ["psalm", "prayer", "gospel reading", "verse", "hymn", "creed", "story", "article"]
+groups = [
+ { name = "Psalms and canticles", figures = ["psalms"] }, { name = "The words of Jesus", figures = ["jesus"] }, { name = "Daily prayer", figures = ["daily prayer"] },
+ { name = "Feasts and seasons", figures = ["christmas", "easter", "pentecost"] }, { name = "Hymns and creeds", figures = ["hymns", "creeds"] }, { name = "Saints", figures = ["mary", "saints"] },
+]
+[sources]
+exact = false
+agreement = 0.97
+[meaning]
+mode = "written"      # a plain explanation beside the text; label it as an explanation, never as Scripture
+[pictures]
+mode = "no_living_beings"      # Catholic and Orthodox libraries may set "figures" after asking their priest; many Reformed churches show no person of the Trinity
+never_show = ["God", "Father", "Holy Spirit", "Jesus", "Christ", "Trinity"]      # churches that use icons remove what they show
+check = ["Count hands and fingers, and check the blessing hand.", "Check the feast: the right people, place and season.", "No lettering in invented Greek or Hebrew."]
+[recitation]
+mode = "human_only"            # no ruling was found on machine voices for private listening; ask your church, then "approved_synthetic"
+music_with_sacred_text = false
+[look]
+accent = "#23436b"
+glow = "#e8c170"
+night = "#0f1a2b"
+[day]
+stops = [ { time = "07:00", name = "Morning prayer", kinds = ["psalm", "prayer"] }, { time = "12:00", name = "Midday prayer", kinds = ["psalm"] }, { time = "18:00", name = "Evening prayer", kinds = ["psalm", "gospel reading"] }, { time = "21:30", name = "Night prayer", kinds = ["psalm", "prayer"] } ]
+[[festivals]]
+name = "Christmas"
+when = "25 December; 7 January in churches on the Julian calendar"
+[[festivals]]
+name = "Easter / Pascha"
+when = "Western and Orthodox dates differ; take each from the church's own calendar"
+[[festivals]]
+name = "Pentecost"
+when = "the fiftieth day, counting Easter as the first"

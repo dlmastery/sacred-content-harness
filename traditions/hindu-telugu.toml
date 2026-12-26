@@ -1,0 +1,48 @@
+# Hindu devotional library for Telugu families. The rules here were learned while making the real library.
+name = "Hindu (Telugu)"
+[respect]
+rules = ["Copy the Sanskrit; never make up names or hymns.", "A list of 16, 108 or 1000 names holds exactly that many names from a published list; never a selection.", "Never show one saint with another saint's picture.", "Telugu for a god ends in the masculine, for a goddess in the feminine; never mixed.", "Never promise cures, wealth or results unless the verse itself says so, and then say 'the hymn says'."]
+[library]
+kinds = ["names", "mantra", "sloka", "hymn", "kavacham", "puja", "festival prayer", "vedic", "story", "article"]
+priority = ["names", "mantra", "sloka", "hymn", "kavacham", "puja", "festival prayer", "vedic", "story", "article"]
+groups = [
+ { name = "Ganesha and Subrahmanya", name_local = "గణేశుడు, సుబ్రహ్మణ్యుడు", figures = ["ganesha", "subrahmanya"] },
+ { name = "Shiva", name_local = "శివుడు", figures = ["shiva", "nataraja", "dakshinamurti", "bhairava"] },
+ { name = "Vishnu", name_local = "విష్ణువు", figures = ["vishnu", "rama", "krishna", "narasimha", "venkateshwara", "hanuman"] },
+ { name = "Devi, the Mother", name_local = "అమ్మవారు", figures = ["lakshmi", "saraswati", "durga", "lalita", "gauri", "annapurna"] },
+ { name = "Planets and Vedic gods", name_local = "గ్రహాలు, వేద దేవతలు", figures = ["surya", "navagraha", "agni", "ganga"] },
+ { name = "Gurus and wisdom", name_local = "గురువులు, సుభాషితాలు", figures = ["guru", "dattatreya", "gita"] },
+]
+[sources]
+trusted_alone = []      # only the owner of a library accepts a source without a second one; do it in project.toml
+never_use = ["vignanam.org", "sanatan.org"]      # their robots file or terms refuse AI agents; see docs/research/hindu-telugu.json. Read every new site's terms yourself.
+agreement = 0.88
+reference_required = false
+[meaning]
+mode = "written"      # written by one model, reviewed by another, approved by a learned reader
+languages = ["te", "en"]
+examples = [
+ { text = "महोदर", good = "పెద్ద ఉదరం గల స్వామి", wrong = "మహా ఉదరం గల స్వామి", why = "unnatural Telugu" },
+ { text = "माधुर्यसिन्धु", good = "మాధుర్యానికి సముద్రం వంటివాడు", wrong = "కరుణా సముద్రుడు", why = "compassion is not in the name" },
+ { text = "पति (lord)", good = "ప్రభువు", wrong = "పతి", why = "a listener hears 'husband'" },
+]
+[pictures]
+mode = "figures"
+never_show = []
+rules = ["Follow the figure's usual dhyana for arms, objects, colour, mount and forehead mark.", "Vaishnava figures wear the namam, Shaiva figures three ash lines, goddesses a red dot.", "No moustache where the tradition has none (Rama, Lakshmana, Krishna).", "No lettering, signature or name plate.", "Give the image model two or three real reference pictures; words alone fail."]
+check = ["Count arms, hands, fingers, legs, heads, moons, tails and horses.", "Check each held object against the dhyana, then the forehead mark, moustache and companions.", "Fail only what an ordinary devotee would notice, or a wrong count, object or figure. Where tradition varies, say so and do not fail it.", "Write the fix with viewer's left and viewer's right."]
+[pictures.marks]
+ganesha = "elephant head, one broken tusk, modak, goad, noose, mouse"
+venkateshwara = "standing, dark, broad white namam covering the eyes' inner part, conch and discus raised, one hand pointing to the feet"
+[recitation]
+mode = "approved_synthetic"      # one Sanskrit voice, approved by the owner after listening, used for everything
+[films]
+any_length_kinds = ["names"]     # 1000 names may run as long as they need
+[books]
+parts = ["cover", "text", "words", "meaning", "practice", "source"]
+[look]
+accent = "#8a1c2b"
+glow = "#f6b32c"
+script_font = "'Noto Serif Devanagari', serif"
+[day]
+stops = [ { time = "05:00", name = "On waking", kinds = ["sloka"] }, { time = "05:30", name = "Bath", kinds = ["sloka"] }, { time = "06:00", name = "Lighting the lamp", kinds = ["sloka"] }, { time = "06:20", name = "Morning prayer", kinds = ["mantra", "hymn"] }, { time = "12:30", name = "Before food", kinds = ["sloka"] }, { time = "18:00", name = "Evening lamp", kinds = ["sloka", "hymn"] }, { time = "21:30", name = "Before sleep", kinds = ["sloka"] } ]

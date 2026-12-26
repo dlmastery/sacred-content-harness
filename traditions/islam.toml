@@ -1,0 +1,46 @@
+# Scholars differ on several points below. The strict choice is set; ask your own scholar before changing it. Sources: docs/research/islam.json
+name = "Islam"
+[respect]
+rules = ["The Arabic Quran is copied letter for letter and mark for mark from one verified edition, never typed or generated.", "Call English and other renderings a translation of the meanings.", "Keep translation, commentary and new writing clearly apart.", "Every hadith carries its collection, number, grading and who graded it.", "Write the honorifics your scholar advises after the names of prophets and companions.", "Printed pages with verses are kept from careless disposal; say so on the page."]
+[library]
+kinds = ["quran", "dua", "dhikr", "names", "hadith", "article"]
+priority = ["quran", "dua", "dhikr", "names", "hadith", "article"]
+groups = [
+ { name = "The Quran", name_local = "القرآن الكريم", figures = ["quran"] }, { name = "Supplications", name_local = "الأدعية", figures = ["dua"] }, { name = "Remembrance", name_local = "الأذكار", figures = ["dhikr"] },
+ { name = "Hadith", name_local = "الحديث", figures = ["hadith"] }, { name = "The year", name_local = "المواسم", figures = ["ramadan", "hajj", "eid"] },
+]
+[sources]
+exact = true
+compare = "exact"
+exact_kinds = ["quran"]
+canonical_editions = { "Tanzil Uthmani" = ["tanzil.net", "api.alquran.cloud"] }      # alquran.cloud serves the Tanzil text
+agreement = 1.0
+grading_required_for = ["hadith"]
+[meaning]
+mode = "published"             # only a named, published translation of the meanings
+[pictures]
+mode = "no_living_beings"      # writing, geometry, mosques, sky and landscape
+never_show = ["God", "Allah", "Muhammad", "prophet", "angel", "companion", "family of the Prophet"]
+rules = ["Calligraphy is set as real text from the verified edition, never drawn by an image model.", "No figure, shadow or face stands for a sacred person.", "Do not place verses on the ground or under feet in a scene."]
+check = ["Look for any person, face or animal; there must be none.", "Look for marks that imitate Arabic writing; there must be none.", "Check mosques and patterns are whole and level."]
+[recitation]
+mode = "human_only"            # some authorities allow reviewed machine recitation as a learning aid, others object
+music_with_sacred_text = false
+[look]
+accent = "#0f5c4d"
+glow = "#d9b45b"
+night = "#071d1a"
+direction = "rtl"
+script_font = "'Amiri Quran', 'Noto Naskh Arabic', serif"
+[day]
+stops = [ { name = "Fajr", kinds = ["dhikr", "quran"] }, { name = "Dhuhr", kinds = ["dhikr"] }, { name = "Asr", kinds = ["dhikr"] }, { name = "Maghrib", kinds = ["dhikr", "dua"] }, { name = "Isha", kinds = ["dhikr"] } ]
+note = "Prayer times change with the day and the place. Follow your own mosque."
+[[festivals]]
+name = "Ramadan"
+when = "the ninth lunar month; its start is announced by the local authority"
+[[festivals]]
+name = "Eid al-Fitr"
+when = "1 Shawwal, as announced locally"
+[[festivals]]
+name = "Eid al-Adha"
+when = "10 Dhu al-Hijja, as announced locally"

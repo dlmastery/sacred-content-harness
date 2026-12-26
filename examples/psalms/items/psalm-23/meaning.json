@@ -1,0 +1,48 @@
+{
+ "writer": "gemini-medium",
+ "doubts": [],
+ "units": [
+  {
+   "n": 1,
+   "text_sha": "1283417933c60a037cebe9c470f22d0fd2c0bcbde7a6ac156f3f4361a9fae81c",
+   "meaning": {
+    "en": "Yahweh is my shepherd. I will not lack anything."
+   }
+  },
+  {
+   "n": 2,
+   "text_sha": "06fe8a728e0d7121321df53b481591754754fbcf1819aac949d04359e98e458f",
+   "meaning": {
+    "en": "He makes me lie down in green pastures. He leads me beside still waters."
+   }
+  },
+  {
+   "n": 3,
+   "text_sha": "3979418b6232704d1a59815c6f7dc9d8fed53742391c406c0f855fbc8682b570",
+   "meaning": {
+    "en": "He restores my soul. He guides me along paths of righteousness for the sake of his name."
+   }
+  },
+  {
+   "n": 4,
+   "text_sha": "03a10012ff19dd4240d542a7bdeb5a705806c6e0ae96d2bb76d81b7c94aa2b6c",
+   "meaning": {
+    "en": "Even though I walk through the valley of the shadow of death, I will not fear any evil, because you are with me. Your rod and your staff comfort me."
+   }
+  },
+  {
+   "n": 5,
+   "text_sha": "5aa07320b66041c10b983a5c1496b23f3a5a11cbc1280efe9c4775cee56bd5c4",
+   "meaning": {
+    "en": "You prepare a table in front of me in the presence of my enemies. You anoint my head with oil. My cup runs over."
+   }
+  },
+  {
+   "n": 6,
+   "text_sha": "934221ebd883c044fb8c8edf01fc05c9d64e6e4756c0214a1c1cf32a8295d399",
+   "meaning": {
+    "en": "Surely goodness and loving kindness will follow me all the days of my life. I will dwell in Yahweh’s house forever."
+   }
+  }
+ ]
+}

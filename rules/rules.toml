@@ -1,0 +1,674 @@
+# Every rule, once. by = who checks it: a program, a second model (check = its prompt) or a person.
+# `python3 -m harness doctor` proves that each check exists and each rule is used by its skill.
+
+[[rule]]
+id = "TEXT-COPY"
+skill = "prove-texts"
+by = "program"
+check = "add"
+rule = "The sacred text enters only through a program that opened the page. No model types, completes or repairs it."
+why = "Models invent verses that sound right."
+
+[[rule]]
+id = "TEXT-TWO"
+skill = "prove-texts"
+by = "program"
+check = "g_sourced"
+rule = "Two different sites or books must agree, unless the owner has accepted one source by name."
+why = "One page can be wrong or incomplete."
+
+[[rule]]
+id = "TEXT-LINK"
+skill = "prove-texts"
+by = "program"
+check = "fetch"
+rule = "Every link is opened by a program before it counts. An address reported by a model proves nothing."
+why = "A writing model invented web addresses."
+
+[[rule]]
+id = "TEXT-EXACT"
+skill = "prove-texts"
+by = "program"
+check = "sha256"
+rule = "Where the tradition needs it, the text is letter for letter from a canonical edition and carries a fingerprint."
+why = "One changed mark can change the meaning."
+
+[[rule]]
+id = "TEXT-COUNT"
+skill = "prove-texts"
+by = "program"
+check = "g_sourced"
+rule = "A list that promises 108 names has 108, from a published list of that size. Never a selection from a longer list."
+why = "A selection was nearly published as a traditional list."
+
+[[rule]]
+id = "TEXT-BLOCKED"
+skill = "prove-texts"
+by = "program"
+check = "never_use"
+rule = "Sites whose terms or robots file refuse automated reading are never opened, directly or through a mirror or another model."
+why = "Respect for the people who made the sites."
+
+[[rule]]
+id = "TEXT-CITE"
+skill = "prove-texts"
+by = "program"
+check = "reference_required"
+rule = "Every item shows where it comes from, on its page and in its description."
+why = "Authenticity must be visible."
+
+[[rule]]
+id = "TEXT-GRADE"
+skill = "prove-texts"
+by = "program"
+check = "grading_required_for"
+rule = "Reported sayings carry collection, number, grading and grader where the tradition grades them."
+why = "A saying without its grading misleads."
+
+[[rule]]
+id = "TEXT-OLD"
+skill = "find-sources"
+by = "person"
+check = ""
+rule = "A scanned old book counts as free only when its printed title page shows the date. The uploader's date is not evidence."
+why = "Modern files were found with invented old dates."
+
+[[rule]]
+id = "TEXT-HYPHEN"
+skill = "prove-texts"
+by = "person"
+check = ""
+rule = "Joined words that a source splits with a hyphen keep the hyphen where readers learn; it is removed only for the chanting voice."
+why = "Glued compounds could not be read."
+
+[[rule]]
+id = "SRC-AGENT"
+skill = "find-sources"
+by = "person"
+check = ""
+rule = "Searching for new sources is a separate agent's job and never holds up making things."
+why = "The owner asked for it."
+
+[[rule]]
+id = "SRC-LICENCE"
+skill = "find-sources"
+by = "person"
+check = ""
+rule = "Record the licence of every source, translation and picture. The old text is free; a modern translation, commentary or photo usually is not."
+why = "So others can reuse the library safely."
+
+[[rule]]
+id = "SRC-NINETY"
+skill = "build-catalogue"
+by = "program"
+check = "keep_ahead"
+rule = "Keep enough unfinished items listed for weeks of work, each a single line with its own stage."
+why = "An idle machine frustrates the owner."
+
+[[rule]]
+id = "CAT-KINDS"
+skill = "build-catalogue"
+by = "program"
+check = "g_found"
+rule = "Every item has one kind and one figure from the tradition's list."
+why = "Pages, order and pictures depend on it."
+
+[[rule]]
+id = "CAT-VARIANTS"
+skill = "build-catalogue"
+by = "person"
+check = ""
+rule = "Look for every variant: other counts of names, other forms of a prayer, other hymns of the same figure. List them under the figure."
+why = "Large parts were missed on the first sweep."
+
+[[rule]]
+id = "CAT-HONEST"
+skill = "build-catalogue"
+by = "program"
+check = "table"
+rule = "Totals are the real totals: the whole catalogue, not only what is ready to make. Never count something else and call it progress."
+why = "\"37 of 50\" hid 387 lists."
+
+[[rule]]
+id = "MEAN-FAITHFUL"
+skill = "write-meanings"
+by = "model"
+check = "meaning"
+rule = "Say everything the text says and nothing more."
+why = "Pretty additions are false."
+
+[[rule]]
+id = "MEAN-PROMISE"
+skill = "write-meanings"
+by = "program"
+check = "never_say"
+rule = "No promises of cures, wealth or results. If the text itself promises something, say 'the text says'."
+why = "Truth and safety."
+
+[[rule]]
+id = "MEAN-SCRIPT"
+skill = "write-meanings"
+by = "program"
+check = "script_share"
+rule = "Each language in its own script, natural and spoken, never half translated."
+why = "It is read aloud."
+
+[[rule]]
+id = "MEAN-NUMBERS"
+skill = "write-meanings"
+by = "program"
+check = "take_meaning"
+rule = "The program puts the text and numbers in; answers with missing, extra or moved numbers are refused whole."
+why = "Shifted lines are hard to see."
+
+[[rule]]
+id = "MEAN-EXAMPLES"
+skill = "write-meanings"
+by = "model"
+check = "meaning"
+rule = "Every real mistake found becomes a wrong/right example in the tradition file."
+why = "Few examples teach better than long rules."
+
+[[rule]]
+id = "MEAN-PUBLISHED"
+skill = "write-meanings"
+by = "program"
+check = "editions"
+rule = "Where the setting says published, only a named published translation with its licence is used, never blended."
+why = "Some traditions and licences require it."
+
+[[rule]]
+id = "MODEL-DELEGATE"
+skill = "delegate-work"
+by = "program"
+check = "delegate"
+rule = "Hand bulk reading and writing to other models. Keep judgement, sampling and decisions."
+why = "It is faster and saves the main agent's budget."
+
+[[rule]]
+id = "MODEL-FOLDER"
+skill = "delegate-work"
+by = "program"
+check = "allowed"
+rule = "A helper model is given one folder and no keys, passwords or personal details. The bridge refuses its requests for anything else; for full isolation run it in a container."
+why = "Safety."
+
+[[rule]]
+id = "MODEL-SECOND"
+skill = "review-meanings"
+by = "program"
+check = "take_review"
+rule = "The reviewer is a different model from the writer and sees the result, not the writer's reasons."
+why = "A writer defends its own mistakes."
+
+[[rule]]
+id = "MODEL-SURE"
+skill = "review-meanings"
+by = "program"
+check = "settle"
+rule = "Certain corrections are applied by the program only if they quote the current wording exactly. Uncertain ones stay open until decided."
+why = "Blind changes break good text."
+
+[[rule]]
+id = "MODEL-SAMPLE"
+skill = "review-meanings"
+by = "person"
+check = ""
+rule = "After each batch the main agent reads a random sample itself: at least 5 items or 5 percent."
+why = "Two models can share a mistake."
+
+[[rule]]
+id = "MODEL-LEARNED"
+skill = "review-meanings"
+by = "program"
+check = "learned_reader"
+rule = "A learned reader of the tradition approves each series, by name."
+why = "Some errors only a person of the tradition sees."
+
+[[rule]]
+id = "PIC-POLICY"
+skill = "make-pictures"
+by = "program"
+check = "never_show"
+rule = "The tradition decides what may be shown. The strict setting stands until its own teacher says otherwise."
+why = "What honours one faith offends another."
+
+[[rule]]
+id = "PIC-REFERENCE"
+skill = "make-pictures"
+by = "model"
+check = "picture"
+rule = "Give the image model two or three real reference pictures and an exact description of counts and sides."
+why = "Words alone gave wrong arms and objects."
+
+[[rule]]
+id = "PIC-JUDGE"
+skill = "make-pictures"
+by = "model"
+check = "picture-check"
+rule = "A checker who did not make the picture looks at enlarged hands, faces and objects before anyone sees it."
+why = "A wrong picture of a god was published once."
+
+[[rule]]
+id = "PIC-SAME"
+skill = "make-pictures"
+by = "program"
+check = "file_sha"
+rule = "The check belongs to the exact file. A changed picture is checked again."
+why = "An edited hand can break the face."
+
+[[rule]]
+id = "PIC-FIGURE"
+skill = "make-pictures"
+by = "program"
+check = "g_pictured"
+rule = "A picture is used only for the figure it shows. No saint stands in for another."
+why = "The wrong saint is worse than none."
+
+[[rule]]
+id = "PIC-FORGOTTEN"
+skill = "make-pictures"
+by = "program"
+check = "library"
+rule = "Nothing waits silently: a picture never checked, or failed and not redrawn, is reported."
+why = "Fourteen pictures waited for ever."
+
+[[rule]]
+id = "PIC-REDRAW"
+skill = "make-pictures"
+by = "program"
+check = "ROUNDS"
+rule = "A failed picture is edited from the checker's exact instruction, up to six rounds, then made new."
+why = "Redrawing from nothing loses what was right."
+
+[[rule]]
+id = "PIC-ONCE"
+skill = "make-pictures"
+by = "program"
+check = "take_picture"
+rule = "Keep one approved picture for each figure and reuse it; add a second only for figures used very often."
+why = "Saves days of drawing and keeps a face familiar."
+
+[[rule]]
+id = "VOICE-ONE"
+skill = "record-recitation"
+by = "program"
+check = "approved_voice"
+rule = "One reciting voice, approved by the owner after listening, for everything. Never change or mix it."
+why = "Familiarity, and the owner said it was perfect."
+
+[[rule]]
+id = "VOICE-HUMAN"
+skill = "record-recitation"
+by = "program"
+check = "human_only"
+rule = "Where the tradition's setting asks for a human reciter, no machine voice recites, and the reciter is named."
+why = "Many scholars object."
+
+[[rule]]
+id = "VOICE-LIMITS"
+skill = "record-recitation"
+by = "person"
+check = ""
+rule = "If the voice cannot do a special chant (accents, cantillation, tajwid), make a book and no film."
+why = "A wrong accent is a wrong text."
+
+[[rule]]
+id = "VOICE-MUSIC"
+skill = "record-recitation"
+by = "program"
+check = "music_with_sacred_text"
+rule = "Music under the sacred text only where the setting allows it."
+why = "Several traditions forbid it."
+
+[[rule]]
+id = "FILM-ORDER"
+skill = "make-films"
+by = "program"
+check = "film"
+rule = "The sacred text first, whole, then the meaning. The words are on the screen while they are heard."
+why = "People learn by hearing and seeing together."
+
+[[rule]]
+id = "FILM-LENGTH"
+skill = "make-films"
+by = "program"
+check = "g_filmed"
+rule = "Up to 180 seconds is a tall Short, longer is wide, 25 minutes at most unless the kind has an exception."
+why = "Decided by the owner, one exception at a time."
+
+[[rule]]
+id = "FILM-WHOLE"
+skill = "make-films"
+by = "person"
+check = ""
+rule = "Never split or shorten a hymn to fit. Too long means another form, such as a book."
+why = "A piece of a prayer is not the prayer."
+
+[[rule]]
+id = "FILM-FRESH"
+skill = "make-films"
+by = "program"
+check = "inputs"
+rule = "A film remembers what it was made from; if text, meaning, picture or voice changes, it is made again."
+why = "Old mistakes stayed on screen."
+
+[[rule]]
+id = "FILM-HEAT"
+skill = "run-for-weeks"
+by = "person"
+check = ""
+rule = "Use the graphics chip's video encoder, reuse unchanged frames, and never draw pictures and film at the same time."
+why = "The machine switched itself off."
+
+[[rule]]
+id = "BOOK-RICH"
+skill = "make-books"
+by = "program"
+check = "g_booked"
+rule = "Every book reaches the standard of the first approved one: cover, text, words, meaning, practice, source and its own painting."
+why = "Thin books disappointed the owner."
+
+[[rule]]
+id = "BOOK-PAPER"
+skill = "make-books"
+by = "program"
+check = "book"
+rule = "Pages look like paper in light and dark mode, one idea to a page, large letters, printable."
+why = "Black pages looked weird."
+
+[[rule]]
+id = "BOOK-WHOLE"
+skill = "make-books"
+by = "program"
+check = "g_booked"
+rule = "Paintings are shown whole. The page is sized to the picture, not the picture to the page."
+why = "Heads and feet were cut off."
+
+[[rule]]
+id = "SITE-TEN"
+skill = "build-website"
+by = "program"
+check = "site_problems"
+rule = "Never more than 10 things at one level. Organise into groups, then subjects, then kinds. Nobody scrolls a wall."
+why = "Organise, organise, organise."
+
+[[rule]]
+id = "SITE-INDEX"
+skill = "build-website"
+by = "program"
+check = "phone_test"
+rule = "A full index of every subject is on every page: a side bar on wide screens, a menu button on phones, and all of it opens on a tap."
+why = "Each redesign lost it."
+
+[[rule]]
+id = "SITE-WORDS"
+skill = "build-website"
+by = "program"
+check = "site_problems"
+rule = "Visitors see no workshop talk: no counts of missing things, 'coming soon', 'show more' or errors."
+why = "It means nothing to them."
+
+[[rule]]
+id = "SITE-UPRIGHT"
+skill = "build-website"
+by = "program"
+check = "site_problems"
+rule = "Words are never set sideways or upright on spines. Covers lie face up."
+why = "It made readers dizzy."
+
+[[rule]]
+id = "SITE-WHOLE"
+skill = "build-website"
+by = "program"
+check = "site_problems"
+rule = "No painting is cropped by the layout."
+why = "Same as in books."
+
+[[rule]]
+id = "SITE-FIT"
+skill = "build-website"
+by = "program"
+check = "phone_test"
+rule = "Nothing is wider than the screen at 360, 390, 820 and 1280, tested with real taps, in light and dark."
+why = "Phones are how families read."
+
+[[rule]]
+id = "SITE-REACH"
+skill = "build-website"
+by = "program"
+check = "phone_test"
+rule = "When a tap opens something below, the page moves there so people notice."
+why = "People thought nothing happened."
+
+[[rule]]
+id = "SITE-WORKS"
+skill = "build-website"
+by = "program"
+check = "phone_test"
+rule = "Every tap does something, sound plays inside the page, previous and next exist, and the browser reports no errors."
+why = "Dead buttons lose trust."
+
+[[rule]]
+id = "SITE-LINKS"
+skill = "build-website"
+by = "program"
+check = "site_problems"
+rule = "Every finished item has its page, book, sound and film linked, with no dead links."
+why = "The owner checks this first."
+
+[[rule]]
+id = "SITE-COMPLETE"
+skill = "build-website"
+by = "program"
+check = "site_problems"
+rule = "The site is built again as soon as anything is finished."
+why = "A stale site looks like no progress."
+
+[[rule]]
+id = "SITE-MOTION"
+skill = "build-website"
+by = "person"
+check = ""
+rule = "Movement serves prayer: it hints at what can be tapped, pauses when touched, and can be switched off. Music starts only when asked."
+why = "Dazzling, never tiring."
+
+[[rule]]
+id = "SITE-DAY"
+skill = "build-website"
+by = "program"
+check = "stops"
+rule = "A daily-practice page and a festival page, with times, previous and next."
+why = "People come back by the hour and the season."
+
+[[rule]]
+id = "SITE-RSI"
+skill = "criticise-website"
+by = "model"
+check = "site-critic"
+rule = "At least three rounds: a fresh critic who has not seen earlier notes, fix, test, publish. Stop when a round finds nothing serious."
+why = "Each round found about twenty real faults."
+
+[[rule]]
+id = "SITE-DECIDED"
+skill = "criticise-website"
+by = "person"
+check = ""
+rule = "A critic may not undo what the owner decided. Make the wish work better instead."
+why = "A critic wanted to remove a loved animation."
+
+[[rule]]
+id = "PUB-GATE"
+skill = "share-and-publish"
+by = "program"
+check = "g_published"
+rule = "Nothing is published unless every earlier gate passes at that moment."
+why = "One gate, no exceptions."
+
+[[rule]]
+id = "PUB-FIRST"
+skill = "share-and-publish"
+by = "program"
+check = "g_shared"
+rule = "Send work to the owner's most important place first. A slow or limited service never stops the making."
+why = "Upload limits held everything up."
+
+[[rule]]
+id = "PUB-SHORTS"
+skill = "share-and-publish"
+by = "person"
+check = ""
+rule = "Short films go up first. A long copy of something already up in short form goes last."
+why = "Best use of a daily limit."
+
+[[rule]]
+id = "PUB-REPLACE"
+skill = "share-and-publish"
+by = "person"
+check = ""
+rule = "To correct something public: share the new one first, then hide the old one."
+why = "There is never a gap."
+
+[[rule]]
+id = "PUB-LIMITS"
+skill = "share-and-publish"
+by = "person"
+check = ""
+rule = "Keep to each service's stated limits, labels for AI-made work and rules for children. Back off when refused."
+why = "Accounts are lost otherwise."
+
+[[rule]]
+id = "PUB-KEYS"
+skill = "share-and-publish"
+by = "person"
+check = ""
+rule = "The owner signs in and types passwords and codes. No key, code or private detail is written to a repository, log or prompt."
+why = "Safety."
+
+[[rule]]
+id = "SHARED-CHANGED"
+skill = "share-and-publish"
+by = "program"
+check = "library"
+rule = "If a shared item no longer passes, the audit says so."
+why = "Corrections must reach the public copy."
+
+[[rule]]
+id = "RUN-FILES"
+skill = "run-for-weeks"
+by = "program"
+check = "status"
+rule = "Progress is worked out from the files each time. No list of 'done' marks."
+why = "Marks and truth drift apart."
+
+[[rule]]
+id = "RUN-RESUME"
+skill = "run-for-weeks"
+by = "program"
+check = "write"
+rule = "After a power cut the owner says 'resume' and nothing else. Every step can run again safely."
+why = "It happened four times."
+
+[[rule]]
+id = "RUN-GAP"
+skill = "run-for-weeks"
+by = "program"
+check = "next_jobs"
+rule = "Never wait for one slow thing while other work is possible. Take turns between subjects."
+why = "The owner asked for full speed without gaps."
+
+[[rule]]
+id = "RUN-HOT"
+skill = "run-for-weeks"
+by = "person"
+check = ""
+rule = "Watch the temperature; pause the least important job first and resume by itself."
+why = "Heat was the real limit."
+
+[[rule]]
+id = "RUN-CHOOSE"
+skill = "run-for-weeks"
+by = "program"
+check = "order"
+rule = "Choose the next item by the tradition's order without asking."
+why = "The owner said: decide for me."
+
+[[rule]]
+id = "OWNER-APPLY"
+skill = "serve-the-owner"
+by = "program"
+check = "library"
+rule = "An answer from the owner is acted on at once, then marked with how."
+why = "35 answers sat unused for a day."
+
+[[rule]]
+id = "OWNER-ONCE"
+skill = "serve-the-owner"
+by = "program"
+check = "ask"
+rule = "Never ask the same thing twice."
+why = "It wastes trust."
+
+[[rule]]
+id = "OWNER-STALE"
+skill = "serve-the-owner"
+by = "program"
+check = "library"
+rule = "The owner's list shows only what truly waits for them."
+why = "Old questions hid the real one."
+
+[[rule]]
+id = "OWNER-RULE"
+skill = "serve-the-owner"
+by = "person"
+check = ""
+rule = "Every correction becomes a lasting rule with a check, not a one-time fix."
+why = "The same fault came back."
+
+[[rule]]
+id = "OWNER-PLAIN"
+skill = "serve-the-owner"
+by = "person"
+check = ""
+rule = "Report in plain words: what is finished, what is not, what is needed. No jargon and no hopeful guesses."
+why = "The owner is not an engineer."
+
+[[rule]]
+id = "OWNER-NUMBERS"
+skill = "serve-the-owner"
+by = "program"
+check = "progress"
+rule = "Every number in a report is counted at that moment, with its total and its speed."
+why = "Wrong totals were noticed at once."
+
+[[rule]]
+id = "OWNER-PAGE"
+skill = "serve-the-owner"
+by = "person"
+check = ""
+rule = "One local page shows progress, finishing times, the long list and what waits for the owner, always up to date and only on this computer."
+why = "They look at it daily."
+
+[[rule]]
+id = "FAITH-VOICE"
+skill = "set-up-tradition"
+by = "person"
+check = ""
+rule = "Describe a tradition as its own people do, name the differences between schools, and make one library for one community."
+why = "Respect."
+
+[[rule]]
+id = "FAITH-ASK"
+skill = "set-up-tradition"
+by = "person"
+check = ""
+rule = "A real person of the community answers the questions listed for the tradition before anything is published."
+why = "A settings file cannot give a ruling."
+
+[[rule]]
+id = "FAITH-STRICT"
+skill = "set-up-tradition"
+by = "program"
+check = "load_profile"
+rule = "A setting nobody has decided is the strict one."
+why = "A mistake then offends no one."

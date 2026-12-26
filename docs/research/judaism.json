@@ -1,0 +1,203 @@
+{
+  "text_editions": [
+    {
+      "name": "Miqra according to the Masorah (MAM), OSIS edition",
+      "language": "Biblical Hebrew and Biblical Aramaic",
+      "url": "https://github.com/bdenckla/MAM-OSIS",
+      "licence": "CC BY-SA 4.0 International. Copy and adapt, including commercially, with attribution, a license link, and an indication of changes. Share distributed adaptations under the same or a compatible license.",
+      "may_be_changed": true,
+      "note": "Download OSIS XML for the Tanakh. This reader's edition draws on the Aleppo Codex and related Masoretic witnesses. The corpus license is documented separately from the tooling license. https://github.com/bdenckla/MAM-basics/blob/main/README.md https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "name": "The Holy Scriptures: A New Translation (Jewish Publication Society, 1917)",
+      "language": "English",
+      "url": "https://developers.sefaria.org/docs/index-and-versions",
+      "licence": "Public domain, as stated by JPS. Reuse and adaptation are unrestricted under that status.",
+      "may_be_changed": true,
+      "note": "Full Tanakh. Use the exact Sefaria version title in the v3 Texts API or select the edition in the per-book JSON export. The Open Siddur Project documents the digitization and JPS's support for adaptations. https://jps.org/resources/tanakh-customer-guide/ https://github.com/Sefaria/Sefaria-Export/blob/master/README.md https://opensiddur.org/readings-and-sourcetexts/mekorot/tanakh/translations/tanakh-the-holy-scriptures-a-new-translation-jps-1917/"
+    },
+    {
+      "name": "Tanakh: The Holy Scriptures, published by JPS (New JPS translation)",
+      "language": "English",
+      "url": "https://www.sefaria.org/Genesis.1",
+      "licence": "CC BY-NC 4.0 International. Copy and adapt for noncommercial purposes with attribution, a license link, and an indication of changes.",
+      "may_be_changed": true,
+      "note": "Full Tanakh. Select the named version in Sefaria's API or per-book JSON export. JPS identifies this as the New JPS translation, first collected in 1985 and subsequently updated. Confirm the exact edition before importing, especially when choosing among JPS versions. https://jps.org/resources/tanakh-customer-guide/ https://creativecommons.org/licenses/by-nc/4.0/ https://github.com/Sefaria/Sefaria-Export/blob/master/README.md https://developers.sefaria.org/docs/usage-of-our-name-and-logo"
+    },
+    {
+      "name": "Unicode/XML Leningrad Codex (UXLC), Tanach.us",
+      "language": "Biblical Hebrew and Biblical Aramaic",
+      "url": "https://www.tanach.us/Pages/XMLFiles.html",
+      "licence": "Tanach.us says the biblical Hebrew text may be viewed or copied in any format without restriction and appreciates a source citation. Its grant does not explicitly address adaptation. Other site files and its look and feel require written permission, and font terms are separate.",
+      "may_be_changed": false,
+      "note": "Whole-book Unicode XML and a corpus ZIP are linked from the opened download page. The false value records the absence of explicit adaptation terms. The publisher distinguishes this maintained text from the Westminster Leningrad Codex. https://www.tanach.us/License.html"
+    }
+  ],
+  "second_sources": [
+    {
+      "name": "Mechon Mamre Hebrew–English Bible, parallel Hebrew and independently prepared JPS 1917 HTML",
+      "url": "https://new.mechon-mamre.org/p/pt/pt0.htm"
+    },
+    {
+      "name": "Chabad Tanakh, Hebrew with Judaica Press English and Rashi, beginning at Genesis 1",
+      "url": "https://www.chabad.org/library/bible_cdo/aid/8165/jewish/Chapter-1.htm"
+    },
+    {
+      "name": "Tanach.us source for comparison against MAM, with Leningrad-based XML by book",
+      "url": "https://www.tanach.us/Pages/XMLFiles.html"
+    }
+  ],
+  "pictures": {
+    "never_show": [
+      "A literal bodily portrait of God. Chabad explains the Torah's bodily language about God as figurative.",
+      "Images made as objects of idolatrous worship. Maimonides and the Shulchan Arukh prohibit making idols."
+    ],
+    "disputed": [
+      "Rabbi Yosef Karo's Shulchan Arukh, Yoreh De'ah 141:4, restricts raised human forms and figures such as angels and the four faces of the Divine Chariot, with an exception for learning and teaching. The code permits flat forms in that clause and treats celestial images separately. For a partial human sculpture, the Tur and Rema are cited as lenient, while the Chabad edition's commentary reads Karo as rejecting that leniency.",
+      "On recognizable flat suns, moons, and stars, Taz permits and Shach forbids. The YU Torah study traces both positions and reports that later decisors generally follow Shach. Karo's teaching exception is a separate consideration."
+    ],
+    "usually_accepted": [
+      "Maimonides permits ordinary animal and plant images, including raised forms, in his discussion of decorative images.",
+      "The Shulchan Arukh permits flat human figures in its raised-versus-flat distinction. Yale documents biblical figures including Moses and Abraham in the ancient Dura-Europos synagogue, an example of historical Jewish practice."
+    ],
+    "urls": [
+      "https://www.chabad.org/library/article_cdo/aid/1595892/jewish/What-is-Gd.htm",
+      "https://www.sefaria.org/Shulchan_Arukh%2C_Yoreh_De%27ah.141",
+      "https://www.chabad.org/library/article_cdo/aid/912361/jewish/Avodat-Kochavim-Chapter-3.htm",
+      "https://download.yutorah.org/2004/1065/750417/the-laws-of-forbidden-images.pdf#page=3",
+      "https://duraeuropos.artgallery.yale.edu/Synagogue"
+    ]
+  },
+  "recitation": {
+    "synthetic_voice": "no ruling found on AI narration of Tanakh for study or devotional media. In a related ruling, Conservative CJLS Rabbi Joshua Heller allows prerecorded video to support personal prayer or study. He says a recording cannot supply a prayer leader or minyan or fulfill the obligation of hearing the shofar or Megillah. The responsum discusses Rabbi Eliezer Waldenberg's separate leniency for live electronic transmission in urgent circumstances.",
+    "music_with_scripture": "Torah chanting uses cantillation, with different melodies across communities, as Chabad explains. Babylonian Talmud Sanhedrin 101a censures turning Song of Songs into secular entertainment and using verses at an inappropriate banquet. Rabbi Moshe Feinstein, Igrot Moshe, Yoreh De'ah 2:142, acknowledges lenient communal practice and discusses applying it to recordings, while counseling stricter practice regarding recordings of blessings and verses for enjoyment. Chabad documents a devotional setting of Deuteronomy 33:4. No source reviewed specifically rules on a separate background soundtrack under spoken scripture in a devotional video.",
+    "urls": [
+      "https://www.rabbinicalassembly.org/sites/default/files/teshuvot/1703225420_74.pdf?id=49630+#page=10",
+      "https://www.sefaria.org/Sanhedrin.101a",
+      "https://torahinmotion.org/sites/default/files/Jewish%20pop%20music%204%20source%20sheet.pdf#page=2",
+      "https://www.chabad.org/library/article_cdo/aid/817346/jewish/Who-Made-Up-the-Way-We-Sing-the-Torah.htm",
+      "https://www.chabad.org/library/article_cdo/aid/668689/jewish/Torah-Medley.htm"
+    ]
+  },
+  "handling": [
+    "Chabad describes reading the four-letter divine name as Adonai in its liturgical context and commonly saying Hashem in ordinary speech. The written consonants do not supply a pronunciation for narration. https://www.chabad.org/library/article_cdo/aid/1595892/jewish/What-is-Gd.htm https://www.chabad.org/library/article_cdo/aid/6281626/jewish/Twenty-One-Names-of-G-d-Used-by-Jews.htm",
+    "Rabbi David Golinkin at the Schechter Institutes says English God may be written in full because the erasure prohibition concerns the sacred Hebrew names. Chabad explains the custom of writing G-d in English and treats changing ordinary transient screen text differently from erasing permanent writing. https://schechter.edu/must-gods-name-be-written-in-english-as-g-d/ https://www.chabad.org/library/article_cdo/aid/944731/jewish/Can-I-delete-Gds-name-on-a-computer-screen.htm",
+    "Chabad directs worn sacred books and Torah-study handouts to genizah and discusses exceptions for ephemeral materials and sheets with pictures alone. It advises separating a Torah passage from an otherwise ordinary newspaper for proper disposal. https://www.chabad.org/library/article_cdo/aid/6969034/jewish/What-You-Need-to-Know-About-Shaimos.htm",
+    "Conservative CJLS Rabbi Avram Israel Reisner calls for genizah for bound sacred books and pages detached from them, including translations. His responsum allows recycling qualifying loose copies and distinguishes pamphlets intended for temporary use from ones kept for long-term sacred use. Reform CCAR similarly permits recycling ephemeral sacred pages and pamphlets under its responsum, while directing durable sacred books to respectful storage, burial, or donation. https://www.rabbinicalassembly.org/sites/default/files/2023-07/cjls-shemot-updated.pdf#page=27 https://www.ccarnet.org/responsa-topics/proper-disposal-of-religious-texts/",
+    "Din Online permits bringing a general-interest magazine containing a Torah passage into a bathroom provided the passage is covered by keeping that page closed and is not read there. The ruling distinguishes that magazine from a sacred book. https://dinonline.org/2015/07/31/torah-in-bathroom-2/",
+    "Rabbi Zushe Wilhelm, writing for Chabad, describes memorial honorifics such as 'may the righteous person's memory be a blessing' after the name of a deceased righteous person. He records differing customs on these formulas and on adding HaKadosh to names of certain eminent figures. https://www.chabad.org/library/article_cdo/aid/273321/jewish/39-Using-Titles.htm"
+  ],
+  "translation": [
+    "JPS calls its editions translations and distinguishes the 1917 and New JPS texts. CCAR Press asks writers to preserve wording in direct quotations and mark alterations with brackets, and sets house editions for Torah, Prophets, and Writings with exceptions when a different translation serves the argument. https://jps.org/resources/tanakh-customer-guide/ https://ravblog.ccarnet.org/wp-content/uploads/2023/08/CCAR-Press-Style-Guide.pdf#page=1",
+    "Mishnah Megillah 4:4, discussed by Reform CCAR, required a public interpreter to render Torah one verse at a time, while allowing up to three verses at a time for the Prophets subject to the passage structure. The CCAR responsum favors preserving continuity of the Hebrew Torah reading and discusses placing translation alongside it. https://www.ccarnet.org/responsa-topics/torah-portion/",
+    "Mishnah Sotah 7:1 lists the Shema, Amidah, and Grace after Meals among recitations permitted in other languages. The Megillah has separate rules. Maimonides, Laws of Megillah and Hanukkah 2:4, permits hearing it in another language under conditions including comprehension and a scroll written in that language. https://www.sefaria.org/Mishnah_Sotah.7.1 https://www.sefaria.org/Mishneh_Torah%2C_Scroll_of_Esther_and_Hanukkah.2.1?with=Commentary+ConnectionsList"
+  ],
+  "secondary_texts": [
+    "CCAR Press asks for precise references for Jewish texts, including chapter and verse or folio, and applies its quotation instructions to published sources. Examples for editorial use include Mishnah Avot 1:1 and Babylonian Talmud Sanhedrin 101a. For midrash and commentaries, identify the work and its numbered passage or the verse being commented on. https://ravblog.ccarnet.org/wp-content/uploads/2023/08/CCAR-Press-Style-Guide.pdf#page=1",
+    "Sefaria classifies siddurim, festival machzorim, Haggadot, and liturgical poetry in its liturgical library, with distinct rites and versions. For a prayer or hymn, record the title or opening words, author if known, rite or movement, source edition, and place in the service as editorial metadata. Identify a midrashic story or rabbinic dictum by its own source when presenting it alongside a biblical passage. https://www.sefaria.org/texts/Liturgy",
+    "CCAR Press supplies a publishing citation practice. The Sefaria library and CCAR guide reviewed offer no single authority-wide grading scale for sayings, prayers, or hymns. Source work, genre, attribution, and version each convey different information. Sefaria directs reusers to check rights on each edition, including translations. https://ravblog.ccarnet.org/wp-content/uploads/2023/08/CCAR-Press-Style-Guide.pdf#page=1 https://www.sefaria.org/texts/Liturgy https://developers.sefaria.org/docs/usage-of-our-name-and-logo"
+  ],
+  "calendar": {
+    "system": "Fixed Hebrew lunisolar calendar, with lunar months and seven leap years per nineteen-year cycle. A leap year includes Adar I and Adar II. Observances are keyed to local sunset and nightfall, with detailed prayer times calculated from the local solar day. The traditional Israel and Diaspora festival schedules differ, and Reform observance generally follows single festival days where the traditional Diaspora adds a day.",
+    "festivals": [
+      {
+        "name": "Shabbat",
+        "when": "Weekly, from Friday sunset through Saturday nightfall. Local candle-lighting is scheduled before sunset."
+      },
+      {
+        "name": "Rosh Hashanah",
+        "when": "Begins 1 Tishrei. Traditional observance is 1–2 Tishrei in Israel and the Diaspora. Reform congregations vary between one and two days, as the Union for Reform Judaism explains."
+      },
+      {
+        "name": "Yom Kippur",
+        "when": "10 Tishrei, beginning the preceding evening."
+      },
+      {
+        "name": "Sukkot",
+        "when": "15–21 Tishrei. The first day is Yom Tov in Israel and the first two in traditional Diaspora observance."
+      },
+      {
+        "name": "Shemini Atzeret and Simchat Torah",
+        "when": "22 Tishrei. Israel combines the two on that date. The traditional Diaspora observes Shemini Atzeret on 22 Tishrei and Simchat Torah on 23 Tishrei. Reform practice generally combines the observances."
+      },
+      {
+        "name": "Hanukkah",
+        "when": "Eight days beginning 25 Kislev, with the first lights the preceding evening."
+      },
+      {
+        "name": "Purim",
+        "when": "14 Adar, using Adar II in a leap year. Jerusalem observes Shushan Purim on 15 Adar or Adar II under the rule for cities walled in Joshua's time. If the fifteenth falls on Shabbat, Jerusalem distributes the observances over Friday, Shabbat, and Sunday."
+      },
+      {
+        "name": "Pesach",
+        "when": "Begins 15 Nisan. Seven days through 21 Nisan in Israel and generally in Reform practice. Eight days through 22 Nisan in traditional Diaspora observance."
+      },
+      {
+        "name": "Shavuot",
+        "when": "6 Sivan, the fiftieth day counted from 16 Nisan. Traditional Diaspora observance also includes 7 Sivan. Israel and Reform communities generally observe one day."
+      }
+    ],
+    "daily_prayers": [
+      {
+        "name": "Shacharit",
+        "time": "Morning. Chabad places the ideal Amidah at sunrise and its preferred deadline at four proportional hours into the day, with a late allowance until halachic noon. The morning Shema has a separate three-hour deadline."
+      },
+      {
+        "name": "Minchah",
+        "time": "Afternoon. Chabad gives the earliest time as half a proportional hour after halachic noon and the ordinary deadline as sunset, with a limited later allowance in pressing circumstances."
+      },
+      {
+        "name": "Maariv or Arvit",
+        "time": "Evening. Chabad gives nightfall as the ideal start, notes earlier communal practice in some cases, and directs those praying early to repeat the evening Shema after nightfall."
+      }
+    ],
+    "urls": [
+      "https://www.chabad.org/library/article_cdo/aid/7092405/jewish/What-You-Need-to-Know-About-the-Times-for-Each-Prayer.htm",
+      "https://www.chabad.org/library/article_cdo/aid/947923/jewish/Kiddush-HaChodesh-Chapter-Six.htm",
+      "https://www.chabad.org/library/article_cdo/aid/526874/jewish/Months.htm",
+      "https://www.sefaria.org/Leviticus.23",
+      "https://www.hebcal.com/holidays/",
+      "https://www.hebcal.com/holidays/?i=on",
+      "https://www.hebcal.com/home/51/diaspora-vs-israel-holiday-torah-schedules",
+      "https://reformjudaism.org/learning/answers-jewish-questions/do-reform-jews-celebrate-one-or-two-days-rosh-hashanah",
+      "https://reformjudaism.org/learning/answers-jewish-questions/passover-7-or-8-days",
+      "https://reformjudaism.org/learning/answers-jewish-questions/why-do-we-read-weeks-torah-portion-over-two-different-weeks",
+      "https://www.hebcal.com/holidays/purim",
+      "https://www.hebcal.com/holidays/shavuot",
+      "https://www.hebcal.com/holidays/chanukah",
+      "https://www.hebcal.com/holidays/sukkot",
+      "https://www.hebcal.com/holidays/pesach",
+      "https://www.chabad.org/library/article_cdo/aid/529865/jewish/About-Lighting-Times.htm",
+      "https://www.chabad.org/holidays/purim/article_cdo/aid/645278/jewish/Shushan-Purim.htm",
+      "https://www.chabad.org/holidays/purim/article_cdo/aid/1522/jewish/When-Shushan-Purim-Is-on-Shabbat.htm",
+      "https://reformjudaism.org/jewish-holidays/shmini-atzeret-and-simchat-torah",
+      "https://reformjudaism.org/jewish-holidays/jewish-calendar",
+      "https://reformjudaism.org/jewish-holidays/shavuot/shavuot-history"
+    ]
+  },
+  "groupings": [
+    "Tanakh and public readings — Torah portions, haftarot from Nevi'im, Psalms and the Five Megillot from Ketuvim.",
+    "Daily prayer — siddur texts for Shacharit, Minchah and Maariv, including Shema and Amidah.",
+    "Shabbat and home blessings — Kabbalat Shabbat, Kiddush, Havdalah and Grace after Meals.",
+    "Festival, fast-day and seasonal liturgy — machzor, Kol Nidrei, Selichot, Pesach Haggadah and the Counting of the Omer.",
+    "Life-cycle and remembrance — wedding blessings, Mourner's Kaddish, Yizkor and El Malei Rachamim.",
+    "Rabbinic study and commentary — Mishnah, Babylonian and Jerusalem Talmuds, midrash, Rashi and halakhic codes.",
+    "Hymns, liturgical poetry and devotional song — Adon Olam, Lecha Dodi, and Shabbat zemirot."
+  ],
+  "common_ai_mistakes": [
+    "Documented by Orthodox Union's Jewish Action interviews: inventing Hebrew quotations and attaching plausible-looking references to nonexistent rabbinic sources. https://jewishaction.com/cover-story/when-rabbis-meet-ai/",
+    "Visual error to check for: drawing a seven-branched Temple menorah in a Hanukkah scene or omitting the distinct shamash from the hanukkiah. https://www.chabad.org/parshah/article_cdo/aid/2884914/jewish/What-is-a-Menorah-Chanukiah.htm",
+    "Visual error to check for: adding printed vowel points or cantillation marks to the parchment of a Torah scroll, or representing divine speech as a literal human figure in the sky. https://www.chabad.org/library/article_cdo/aid/817346/jewish/Who-Made-Up-the-Way-We-Sing-the-Torah.htm https://www.chabad.org/library/article_cdo/aid/1595892/jewish/What-is-Gd.htm",
+    "Hebrew and audio errors to check for: mirrored or disconnected Hebrew, swapped vowel points, reading the four-letter name as written, or presenting a single melody as the cantillation of every community. https://www.chabad.org/library/article_cdo/aid/817346/jewish/Who-Made-Up-the-Way-We-Sing-the-Torah.htm https://www.chabad.org/library/article_cdo/aid/1595892/jewish/What-is-Gd.htm",
+    "Editorial error to check for: combining the wording from JPS 1917 and New JPS while labeling the result a quotation from one edition, or merging distinct siddur rites in a single service. https://jps.org/resources/tanakh-customer-guide/ https://developers.sefaria.org/docs/index-and-versions https://www.sefaria.org/texts/Liturgy",
+    "Calendar error to check for: using midnight or a fixed clock time for observance boundaries, placing Purim in Adar I, or showing the same festival duration for every community. https://www.chabad.org/library/article_cdo/aid/7092405/jewish/What-You-Need-to-Know-About-the-Times-for-Each-Prayer.htm https://www.hebcal.com/holidays/purim https://reformjudaism.org/learning/answers-jewish-questions/passover-7-or-8-days"
+  ],
+  "ask_a_person": [
+    "Ask the rabbi serving the intended community how it applies image rules to angels, celestial bodies, figures from scripture, and drawings that are both decorative and educational.",
+    "Ask a rabbi and a trained Torah reader or cantor to review the reading's purpose, vocalization, cantillation tradition, treatment of divine names and blessings, and whether synthetic speech or accompaniment is appropriate for the intended use.",
+    "Ask the local rabbi or genizah provider what it accepts and how to handle print proofs, detachable pages, transliterations, illustrations containing names, and English or Hebrew translations.",
+    "Ask the relevant rabbi or liturgy editor which rite and edition to represent, how to label translations and paraphrases, and which local calendar, festival-length, and prayer-time conventions apply.",
+    "Ask the congregation's rabbi about filming, recording, streaming, and playback on Shabbat or festivals, particularly when viewers may intend to fulfill a ritual obligation.",
+    "Ask a Hebrew proofreader or a trained sofer to review rendered lettering and drawings of a Sefer Torah, mezuzah, tefillin, or other scribal objects."
+  ]
+}

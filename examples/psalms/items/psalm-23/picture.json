@@ -1,0 +1,41 @@
+{
+ "file": "pictures/psalms-14994c53.jpg",
+ "sha256": "14994c53df0d09b5fbed57bfe05a3b1ada25f74075a47b7e86c94e6968f2ce97",
+ "figure": "psalms",
+ "shows": [
+  "pool",
+  "path",
+  "olive tree",
+  "staff",
+  "hills",
+  "sunrise"
+ ],
+ "maker": "Qwen-Image 2.1",
+ "made_by_ai": true,
+ "licence": null,
+ "checks": [
+  {
+   "shows": [
+    "pool",
+    "path",
+    "tree",
+    "staff",
+    "hills",
+    "grass",
+    "sky",
+    "stones"
+   ],
+   "verdict": "PASS",
+   "errors": [],
+   "notes": [
+    "the staff leans naturally and has one curved top"
+   ],
+   "fix": "",
+   "checker": "claude-opus-5-6",
+   "sha256": "14994c53df0d09b5fbed57bfe05a3b1ada25f74075a47b7e86c94e6968f2ce97",
+   "when": "2026-12-26",
+   "living_beings": false,
+   "right_figure": true
+  }
+ ]
+}

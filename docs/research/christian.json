@@ -1,0 +1,232 @@
+{
+  "text_editions": [
+    {
+      "name": "World English Bible (Catholic)",
+      "language": "English (American)",
+      "url": "https://www.ebible.org/details.php?id=eng-web-c",
+      "licence": "Public domain. The publisher permits copying, publishing, selling, public reading and broadcasting. World English Bible is its trademark. If the actual text changes, use another name.",
+      "may_be_changed": true,
+      "note": "Publisher's USFM download. The designation describes this edition's selection of books. For Roman Catholic Mass in the United States, use the approved Lectionary. https://www.usccb.org/offices/new-american-bible/permissions"
+    },
+    {
+      "name": "World English Bible (2020 stable edition)",
+      "language": "English (American)",
+      "url": "https://ebible.org/details.php?id=eng-web",
+      "licence": "Public domain. The publisher permits public and commercial reuse. If you change the actual text, do not call the result the World English Bible, a trademark of eBible.org.",
+      "may_be_changed": true,
+      "note": "Publisher's USFM download. Inspect the edition's book list before configuring the library. eBible offers several WEB editions with different book selections and renderings of the divine name."
+    },
+    {
+      "name": "Westminster Leningrad Codex",
+      "language": "Biblical Hebrew and Biblical Aramaic",
+      "url": "https://ebible.org/bible/details.php?id=hebwlc",
+      "licence": "The provider lists this text as public domain.",
+      "may_be_changed": true,
+      "note": "Hebrew Bible/Masoretic Old Testament text with machine-readable ZIP downloads, including verse-per-line and SQL. This entry covers the text in the linked edition. Morphology from other releases can carry separate terms."
+    },
+    {
+      "name": "The Greek New Testament: SBL Edition",
+      "language": "Koine Greek",
+      "url": "https://github.com/Faithlife/SBLGNT",
+      "licence": "CC BY 4.0 International. Share or adapt, including commercially, with appropriate credit, a link to the licence, and an indication of changes. Retain supplied notices and apply no further restrictions. https://creativecommons.org/licenses/by/4.0/",
+      "may_be_changed": true,
+      "note": "Publisher repository with source files. Critical Greek New Testament edited by Michael W. Holmes, copyright 2010 Society of Biblical Literature and Logos Bible Software. Check a parish lectionary separately for its reading and textual form."
+    }
+  ],
+  "second_sources": [
+    {
+      "name": "Bible Gateway — independently hosted World English Bible edition for comparing shared WEB passages",
+      "url": "https://www.biblegateway.com/versions/World-English-Bible-WEB/"
+    },
+    {
+      "name": "STEP Bible, Tyndale House — independently hosted SBL Greek New Testament with upgraded notes",
+      "url": "https://www.stepbible.org/version.jsp?version=SBLG"
+    },
+    {
+      "name": "Unicode/XML Leningrad Codex — alternate digital witness to the Leningrad tradition; compare releases and corrections",
+      "url": "https://tanach.us/"
+    },
+    {
+      "name": "USCCB — official U.S. Roman Catholic daily Lectionary readings and NABRE Bible access; compare liturgical selection or translation differences",
+      "url": "https://bible.usccb.org/"
+    },
+    {
+      "name": "Orthodox Church in America — official daily Scripture readings; compare pericopes and service assignments",
+      "url": "https://www.oca.org/readings"
+    }
+  ],
+  "pictures": {
+    "never_show": [
+      "Catholic Catechism §§2129–2132 and the OCA account of Nicaea II reserve adoration for God. Both distinguish venerating a sacred image from treating the object itself as a god.",
+      "The Orthodox Presbyterian Church publishes Westminster Larger Catechism Q109, which forbids representations of God, including any of the three Persons. This includes an image presented as Jesus for an audience applying that standard.",
+      "The OCA’s Images of God Q&A calls a human portrayal of the Father traditionally incorrect for Orthodox icons. It records that some Orthodox defend such images through the Ancient of Days and that such images exist in some churches."
+    ],
+    "disputed": [
+      "Roman Catholic Catechism §§2131–2132 and the OCA’s account of the Seventh Ecumenical Council affirm images of the incarnate Christ and veneration of sacred images. The OPC’s Westminster Larger Catechism Q109 prohibits depicting any person of the Trinity and worshipping an image or God in or by it.",
+      "The Lutheran Church–Missouri Synod’s account of Luther permits images for remembrance and instruction and rejects idolatry. The Church of England’s historic Article XXII rejects the Roman doctrine concerning worship and adoration of images and relics.",
+      "An OCA Wonder contributor objects to using sacred icons merely as cover decoration and on disposable envelopes and merchandise. This is attributed pastoral guidance about icon reproductions."
+    ],
+    "usually_accepted": [
+      "Catholic and Eastern Orthodox sources affirm Christ, the Mother of God, angels and saints as subjects of sacred images. Nicaea II grounds depiction of Christ in the Incarnation.",
+      "The LCMS account describes a Lutheran place for instructional and commemorative images. The OCA publishes named examples of Orthodox feast icons and explains the finger placement for blessings in icons."
+    ],
+    "urls": [
+      "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_1/iv_you_shall_not_make_for_yourself_a_graven_image.index.html",
+      "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/eighth-century/iconoclasm",
+      "https://www.oca.org/questions/liturgicarts/images-of-god",
+      "https://www.opc.org/lc.html",
+      "https://www.lcms.org/resources/post/luther-and-the-iconoclasts",
+      "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion",
+      "https://www.oca.org/wonder/accidental-iconoclasm",
+      "https://www.oca.org/fs/icons-of-twelve-great-feasts",
+      "https://www.oca.org/questions/liturgicarts/placement-of-fingers-in-icons"
+    ]
+  },
+  "recitation": {
+    "synthetic_voice": "No ruling found specifically on synthetic Scripture narration in an independently produced devotional video, audiobook or website in the authorities consulted. For Roman Catholic Mass, the GIRM assigns Scripture readings to a reader and the Gospel to a deacon or priest, and U.S. broadcast guidelines describe televising an actual celebration. The OPC Larger Catechism Q156 distinguishes public congregational reading from reading privately or in families. The UK United Reformed Church calls for human review and transparency where generative AI contributes meaningfully to public or liturgical material. The Vatican’s Antiqua et nova addresses responsibility and misleading synthetic media in general.",
+    "music_with_scripture": "The Roman Missal prefers a sung responsorial Psalm at Mass, with recitation provided for when singing is unavailable. The USCCB’s televised-liturgy guidance calls pre-recorded music inappropriate for the liturgy. OCA service books and music resources include Psalm-based chants such as prokeimena. OPC Westminster Confession 21.5 includes reverent Scripture reading and singing psalms among the elements of ordinary worship. Church of England Common Worship allows certain traditional texts in other versions, especially in musical settings. These sources concern worship and its texts. No general rule for a soundtrack under privately produced Scripture narration was found.",
+    "urls": [
+      "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "https://www.usccb.org/prayer-and-worship/the-mass/frequently-asked-questions/guidelines-for-televising-the-liturgy",
+      "https://www.opc.org/lc.html",
+      "https://urc.org.uk/generative-ai-guidance/",
+      "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/01/28/250128b.html",
+      "https://www.oca.org/liturgics/about-liturgical-music",
+      "https://www.oca.org/liturgics/service-texts",
+      "https://www.opc.org/wcf.html",
+      "https://www.churchofengland.org/liturgy/common-worship/rules-regulating-authorized-forms-service"
+    ]
+  },
+  "handling": [
+    "Roman Catholic Catechism §§2142–2146 calls for reverence toward God’s name and forbids its improper use, including abuse of the names of Jesus Christ, the Virgin Mary and the saints. OPC Larger Catechism Q112–113 likewise calls for reverent use of God’s names, titles, attributes and Word and prohibits misuse. Sources: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_2/i_the_name_of_the_lord_is_holy.html | https://www.opc.org/lc.html",
+    "The USCCB relays the Roman Catholic liturgical directive to neither use nor pronounce the Tetragrammaton as the divine name in the liturgy, using the equivalent of Lord in liturgical translations. Its note distinguishes a few approved Lectionary place names that contain Yahweh. The directive concerns liturgy. Sources: https://www.usccb.org/prayer-and-worship/the-mass/frequently-asked-questions/the-name-of-god-in-the-liturgy",
+    "At Roman Catholic Mass the GIRM has the minister carry the Book of the Gospels to the ambo and venerate it with a kiss after the Gospel. Canon 827 §4 governs which religious or moral publications may be displayed, sold or distributed in Catholic churches or oratories. Sources: https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2 | https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann822-833_en.html",
+    "For a worn Bible, Catholic Answers gives burial or burning as respectful options, and The Gospel Coalition’s evangelical contributor gives options including recycling. For Orthodox icon reproductions, the OCA Wonder contributor gives examples to avoid such as easily discarded envelopes and purely decorative placement. The sources address these materials and settings specifically. Sources: https://www.catholic.com/qa/what-is-the-appropriate-means-to-dispose-of-an-old-bible | https://www.thegospelcoalition.org/article/ask-tgc-dispose-bible/ | https://www.oca.org/wonder/accidental-iconoclasm",
+    "The church resources use titles such as Saint or St. and, in OCA material, Theotokos or Mother of God. No general rule requiring a spoken or printed honorific after every mention of Jesus, Mary or a saint was found in the sources consulted. Sources: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_1/iv_you_shall_not_make_for_yourself_a_graven_image.index.html | https://www.oca.org/fs/icons-of-twelve-great-feasts"
+  ],
+  "translation": [
+    "Vatican II’s Dei Verbum §22 calls for suitable and correct vernacular translations, especially from the original texts. Latin Catholic canon 825 requires approval by the Apostolic See or the bishops’ conference to publish Scripture, with necessary and sufficient annotations for vernacular translations. It provides a route for approved ecumenical translations. Sources: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html | https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann822-833_en.html",
+    "The Catholic Catechism lists 46 Old Testament books (45 when Jeremiah and Lamentations are counted together) and 27 New Testament books. The OCA’s canon Q&A describes the Eastern Orthodox reception of the Septuagint Old Testament and books beyond the Protestant canon. OPC Westminster Confession 1 excludes the Apocrypha from the canon. Anglican Article VI allows certain other books to be read for instruction in life and manners while excluding them as grounds for doctrine. Sources: https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html | https://www.oca.org/questions/scripture/canon-of-scripture | https://www.opc.org/wcf.html | https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion",
+    "OPC Westminster Confession 1.8 calls for translation from the original tongues into the ordinary language of each nation. Church of England Common Worship states rules for the Bible versions used in authorized services. Sources: https://www.opc.org/wcf.html | https://www.churchofengland.org/liturgy/common-worship/rules-regulating-authorized-forms-service",
+    "The sources describe Bible translations as translations or versions. No mandatory label equivalent to ‘translation of the meanings’ was found. The WEB publisher requires a new name if its actual text changes, and CC BY 4.0 requires indicating changes to SBLGNT. Sources: https://www.ebible.org/details.php?id=eng-web-c | https://github.com/Faithlife/SBLGNT | https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "secondary_texts": [
+    "Roman Catholic Directory on Popular Piety §§16–17 says devotional texts should draw on Scripture, liturgy, the Fathers and the Magisterium and that public devotional prayers require the local ordinary’s approval. Canon 826 §3 separately requires the local ordinary’s permission to publish prayer books for the public or private use of the faithful. USCCB policy sets permission conditions for liturgical text reuse. Sources: https://www.vatican.va/content/dam/wss/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html | https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann822-833_en.html | https://www.usccb.org/committees/divine-worship/policies/copyright-permissions-requirements",
+    "OCA publishes service texts keyed to occasion and date and gives separate information about its liturgical music downloads. Identify the service, feast, text type, tone and version where given. Hymns, canons and saints’ lives can be catalogued separately from Scripture. Sources: https://www.oca.org/liturgics/service-texts | https://www.oca.org/liturgics/about-liturgical-music | https://www.oca.org/fs/icons-of-twelve-great-feasts",
+    "Church of England Common Worship distinguishes authorized forms and publishes copyright terms for local print, required notices and other uses. The OPC distinguishes its confession and catechisms from Scripture, which it identifies as the infallible rule. Historic Anglican Article VI and OPC Westminster Confession 1 classify the Apocrypha differently. Sources: https://www.churchofengland.org/liturgy/common-worship/rules-regulating-authorized-forms-service | https://www.churchofengland.org/help/copyright | https://www.opc.org/qa.html?question_id=113 | https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion | https://www.opc.org/wcf.html",
+    "For editorial provenance, record the credited author or traditional attribution, work and section or feast, edition, translator and publisher. Mark uncertain attributions and editorial adaptations as such. The publishers consulted give different rights for Bible text, liturgical wording and music. No common Catholic, Orthodox and Protestant grading system for attributed sayings was found. Sources: https://www.usccb.org/committees/divine-worship/policies/copyright-permissions-requirements | https://www.churchofengland.org/help/copyright | https://www.oca.org/liturgics/about-liturgical-music | https://www.usccb.org/offices/new-american-bible/permissions"
+  ],
+  "calendar": {
+    "system": "The Roman Rite and Church of England have a Western liturgical year beginning with Advent and calculate Easter on Gregorian tables. Eastern Orthodox calendars center on Pascha and mark September 1 as the beginning of the church year. Old-calendar churches use Julian dates for fixed feasts, while jurisdictions using the Revised Julian calendar observe most fixed feasts on the corresponding civil Gregorian dates in the current era. Orthodox churches generally use the Julian Paschalion, with local exceptions. Protestant calendars differ by denomination. The Anglican entries here are Church of England examples.",
+    "festivals": [
+      {
+        "name": "Easter Day (Roman Catholic and Church of England)",
+        "when": "Sunday after the ecclesiastical Paschal full moon on or after March 21, calculated according to the Gregorian ecclesiastical tables."
+      },
+      {
+        "name": "Pascha (Eastern Orthodox)",
+        "when": "Sunday after the Paschal full moon using the Julian ecclesiastical reckoning for the equinox and lunar tables in the customary Orthodox Paschalion. Confirm the local jurisdiction’s published Paschal calendar."
+      },
+      {
+        "name": "Christmas / Nativity of Christ",
+        "when": "December 25 on the church’s fixed-feast calendar. December 25 Julian currently falls on January 7 Gregorian in the civil calendar."
+      },
+      {
+        "name": "First Sunday of Advent (Roman Rite and Church of England)",
+        "when": "The fourth Sunday before Christmas Day, falling November 27 through December 3."
+      },
+      {
+        "name": "Ash Wednesday (Roman Rite and Church of England)",
+        "when": "Wednesday 46 calendar days before Easter Sunday."
+      },
+      {
+        "name": "Beginning of Great Lent / Clean Monday (Byzantine Orthodox)",
+        "when": "Monday seven weeks before Orthodox Pascha, following Forgiveness Sunday."
+      },
+      {
+        "name": "Ascension",
+        "when": "The fortieth day of Easter or Pascha inclusive, a Thursday. In some Roman Catholic jurisdictions its observance is transferred to the following Sunday, which is the Seventh Sunday of Easter."
+      },
+      {
+        "name": "Pentecost",
+        "when": "The fiftieth day of Easter or Pascha inclusive, a Sunday."
+      },
+      {
+        "name": "Annunciation (Eastern Orthodox fixed feast)",
+        "when": "March 25 on the jurisdiction’s fixed-feast calendar. Consult local rubrics if it coincides with Paschal services."
+      }
+    ],
+    "daily_prayers": [
+      {
+        "name": "Roman Catholic Lauds (Morning Prayer)",
+        "time": "Morning."
+      },
+      {
+        "name": "Roman Catholic Vespers (Evening Prayer)",
+        "time": "Evening."
+      },
+      {
+        "name": "Roman Catholic Compline (Night Prayer)",
+        "time": "Before retiring."
+      },
+      {
+        "name": "Roman Catholic Office of Readings and Daytime Prayer",
+        "time": "Office of Readings may be prayed at any hour. Daytime Prayer has midmorning, midday and midafternoon forms."
+      },
+      {
+        "name": "Eastern Orthodox Vespers and Compline",
+        "time": "Vespers in the evening begins the liturgical day. Compline follows in the evening, traditionally after supper."
+      },
+      {
+        "name": "Eastern Orthodox Nocturns and Matins (Orthros)",
+        "time": "Nocturns is the midnight office and Matins the morning office. The OCA diocesan outline also describes Matins joined to Saturday evening or feast vigils."
+      },
+      {
+        "name": "Eastern Orthodox First, Third, Sixth and Ninth Hours",
+        "time": "Traditional times are approximately 6 a.m., 9 a.m., noon and 3 p.m. respectively. Parish schedules can combine offices."
+      },
+      {
+        "name": "Church of England Morning Prayer, Prayer During the Day, Evening Prayer and Night Prayer",
+        "time": "Morning, during the day, evening and before bed respectively, as set out in Common Worship: Daily Prayer."
+      }
+    ],
+    "urls": [
+      "https://www.liturgyoffice.org.uk/Resources/GIRM/Documents/GNLY.pdf",
+      "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/christmas/announcement-of-easter-and-the-moveable-feasts",
+      "https://www.churchofengland.org/liturgy/common-worship/calendar-and-date-easter-and-other-variable-dates",
+      "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/church-year",
+      "https://www.oca.org/reflections/fr.-lawrence-farley/a-papal-calendar",
+      "https://www.oca.org/fs/paschal-cycle",
+      "https://www.oca.org/fs/icons-of-twelve-great-feasts",
+      "https://www.saet.ac.uk/Christianity/ChristianYear",
+      "https://www.usccb.org/prayer-and-worship/liturgy-of-the-hours",
+      "https://www.nynjoca.org/article/services-of-the-daily-cycle",
+      "https://www.churchofengland.org/liturgy/common-worship/daily-prayer/general-introduction"
+    ]
+  },
+  "groupings": [
+    "Scripture and reading plans — complete Bible editions, verse references, daily readings and Sunday or feast lectionaries.",
+    "Psalms and biblical canticles — Psalter, responsorial Psalms, Orthodox kathismata, Magnificat and Benedictus.",
+    "Daily offices and household prayer — Roman Liturgy of the Hours, Orthodox Hours and Compline, Anglican Morning and Evening Prayer, and family prayers.",
+    "Services and sacraments — Roman Mass, Byzantine Divine Liturgy, Anglican Holy Communion, baptism and marriage rites.",
+    "Personal and intercessory devotions — Rosary, Jesus Prayer, litanies, collects and family intercessions.",
+    "Hymns and chants — troparia, kontakia, metrical psalms, congregational hymns and settings of canticles.",
+    "Feasts, saints and commemorations — proper readings, collects, synaxarion entries, saints’ lives and feast icons.",
+    "Creeds, teaching and historical writings — Nicene Creed, church catechisms, Anglican Articles, confessions and writings of the Church Fathers."
+  ],
+  "common_ai_mistakes": [
+    "Joining the wording of two translations and labeling it as a verbatim quotation from one. Other checks include verses with different numbering in Hebrew and Septuagint-based Psalters, edition-specific book lists, and Bible text mixed with a lectionary’s editorial introduction. Sources: https://www.ebible.org/details.php?id=eng-web-c | https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html | https://www.oca.org/questions/scripture/canon-of-scripture | https://bible.usccb.org/ | https://www.oca.org/readings",
+    "Drawing a bearded Father in a Byzantine-style icon, misdrawing the fingers of Christ’s blessing, or borrowing another feast’s imagery. Compare the intended subject with the OCA’s examples and identify narrative illustrations separately from traditional icons. Sources: https://www.oca.org/questions/liturgicarts/images-of-god | https://www.oca.org/questions/liturgicarts/placement-of-fingers-in-icons | https://www.oca.org/fs/icons-of-twelve-great-feasts | https://www.oca.org/wonder/icon-and-nativity-god-revealing-himself",
+    "Copying Western Easter into an Orthodox calendar, confusing civil and Julian dates for the Nativity, or scheduling Clean Monday on Ash Wednesday. Sources: https://www.churchofengland.org/liturgy/common-worship/calendar-and-date-easter-and-other-variable-dates | https://www.oca.org/reflections/fr.-lawrence-farley/a-papal-calendar | https://www.oca.org/fs/paschal-cycle",
+    "Putting Yahweh into a narrated replacement for an approved Roman Catholic liturgical reading, or using the ordinary Bible API in place of the official Lectionary when a video claims to present the Mass readings. Sources: https://www.usccb.org/prayer-and-worship/the-mass/frequently-asked-questions/the-name-of-god-in-the-liturgy | https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2 | https://www.usccb.org/offices/new-american-bible/permissions | https://bible.usccb.org/",
+    "Inventing a saying attributed to a saint, labeling an AI-written paraphrase as a named historic prayer, or attaching a saint’s feast to the wrong service text. Sources: https://urc.org.uk/generative-ai-guidance/ | https://www.oca.org/liturgics/service-texts | https://www.vatican.va/content/dam/wss/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html",
+    "Cloning the sound of a real cleric or reader and presenting the synthetic audio as their own recording. The Vatican note discusses deceptive synthetic media, and the URC guidance calls for transparency about significant AI contributions. Sources: https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/01/28/250128b.html | https://urc.org.uk/generative-ai-guidance/"
+  ],
+  "ask_a_person": [
+    "Ask the Catholic diocesan worship office or local ordinary which approved text and permissions apply when a project is a prayer book, an edition of Scripture, a liturgical aid or a Mass broadcast. Sources: https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann822-833_en.html | https://www.usccb.org/committees/divine-worship/policies/copyright-permissions-requirements | https://www.usccb.org/prayer-and-worship/the-mass/frequently-asked-questions/guidelines-for-televising-the-liturgy | https://www.usccb.org/offices/new-american-bible/permissions",
+    "Ask an Orthodox priest or experienced iconographer how the jurisdiction handles proposed images of the Father or Trinity, cropping an icon, placement on book covers or merchandise, and the treatment of print proofs or damaged reproductions. Sources: https://www.oca.org/questions/liturgicarts/images-of-god | https://www.oca.org/wonder/accidental-iconoclasm | https://www.oca.org/questions/liturgicarts/placement-of-fingers-in-icons",
+    "Ask the Orthodox parish which calendar, lectionary and Paschalion to use and when its services are actually held. Ask the Protestant minister or elders which confessional and worship standards apply to depictions, public readings and music. Sources: https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/church-year | https://www.oca.org/reflections/fr.-lawrence-farley/a-papal-calendar | https://www.nynjoca.org/article/services-of-the-daily-cycle | https://www.opc.org/qa.html?question_id=113 | https://www.churchofengland.org/liturgy/common-worship/rules-regulating-authorized-forms-service | https://www.lcms.org/resources/post/luther-and-the-iconoclasts",
+    "Ask the local church authority whether a proposed synthetic reading has a role in its specific setting. Ask the publisher or rights holder directly about proposed AI, adaptation, audio recording and commercial use when the published permissions leave the intended use unclear. Sources: https://www.usccb.org/prayer-and-worship/the-mass/frequently-asked-questions/guidelines-for-televising-the-liturgy | https://urc.org.uk/generative-ai-guidance/ | https://www.usccb.org/offices/new-american-bible/permissions | https://www.usccb.org/committees/divine-worship/policies/copyright-permissions-requirements | https://www.churchofengland.org/help/copyright",
+    "Ask a biblical-language specialist or liturgical editor to resolve textual variants, Psalm numbering, unfamiliar names and pronunciations, and an uncertain quotation or attribution before release. Sources: https://github.com/Faithlife/SBLGNT | https://ebible.org/bible/details.php?id=hebwlc | https://www.oca.org/questions/scripture/canon-of-scripture | https://www.oca.org/liturgics/service-texts"
+  ]
+}

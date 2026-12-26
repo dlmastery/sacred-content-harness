@@ -1,0 +1,37 @@
+# Communities differ; ask your rabbi. Sources: docs/research/judaism.json
+name = "Judaism"
+[respect]
+rules = ["Name the edition and the rite (Ashkenaz, Sefard, Edot HaMizrach ...) with every prayer.", "The four-letter Name is never sounded out; readers say Adonai in prayer and Hashem in speech.", "Tell people who print pages with the Hebrew Name how to treat them (genizah).", "Never blend JPS 1917 with the new JPS translation."]
+[library]
+kinds = ["blessing", "psalm", "prayer", "torah reading", "piyut", "study", "story"]
+priority = ["blessing", "psalm", "prayer", "torah reading", "piyut", "study", "story"]
+groups = [ { name = "Daily prayer", name_local = "תפילה", figures = ["daily prayer"] }, { name = "Shabbat and home", name_local = "שבת", figures = ["shabbat"] }, { name = "Tanakh", name_local = "תנ״ך", figures = ["torah", "psalms"] }, { name = "Festivals", name_local = "חגים", figures = ["pesach", "sukkot", "rosh hashanah"] }, { name = "Songs and poems", name_local = "פיוטים", figures = ["piyut"] } ]
+[sources]
+exact = true
+compare = "exact"
+exact_kinds = ["torah reading", "psalm"]
+canonical_editions = { "Miqra according to the Masorah" = ["github.com/bdenckla/mam-osis", "raw.githubusercontent.com/bdenckla/mam-osis"], "Westminster Leningrad Codex" = ["ebible.org"], "UXLC" = ["tanach.us"] }
+agreement = 1.0
+[meaning]
+mode = "published"
+[pictures]
+mode = "no_living_beings"
+never_show = ["God", "angel"]
+check = ["Hanukkah lamp: eight lights and one set apart; the Temple menorah has seven.", "No vowel points or melody marks drawn on a Torah scroll.", "No imitation Hebrew, no mirrored letters."]
+[recitation]
+mode = "human_only"
+[look]
+accent = "#1e3f7a"
+glow = "#d8b14a"
+night = "#0c1530"
+direction = "rtl"
+script_font = "'Noto Serif Hebrew', 'SBL Hebrew', serif"
+[day]
+stops = [ { name = "Shacharit", kinds = ["blessing", "psalm", "prayer"] }, { name = "Minchah", kinds = ["psalm", "prayer"] }, { name = "Maariv", kinds = ["prayer"] } ]
+note = "The hours of prayer follow sunrise and sunset. Ask your synagogue."
+[[festivals]]
+name = "Shabbat"
+when = "Friday before sunset to Saturday nightfall, by local times; schedule no uploads then if your community asks"
+[[festivals]]
+name = "Pesach"
+when = "from 15 Nisan; every date begins the evening before"

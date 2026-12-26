@@ -1,0 +1,73 @@
+{
+ "units": [
+  {
+   "n": 1,
+   "text": "I will lift up my eyes to the hills.\nWhere does my help come from?"
+  },
+  {
+   "n": 2,
+   "text": "My help comes from Yahweh,\nwho made heaven and earth."
+  },
+  {
+   "n": 3,
+   "text": "He will not allow your foot to be moved.\nHe who keeps you will not slumber."
+  },
+  {
+   "n": 4,
+   "text": "Behold, he who keeps Israel\nwill neither slumber nor sleep."
+  },
+  {
+   "n": 5,
+   "text": "Yahweh is your keeper.\nYahweh is your shade on your right hand."
+  },
+  {
+   "n": 6,
+   "text": "The sun will not harm you by day,\nnor the moon by night."
+  },
+  {
+   "n": 7,
+   "text": "Yahweh will keep you from all evil.\nHe will keep your soul."
+  },
+  {
+   "n": 8,
+   "text": "Yahweh will keep your going out and your coming in,\nfrom this time forward, and forever more."
+  }
+ ],
+ "sha256": "d8d7a13c6bbb8b0466e55cb7a9586291f49afc83f790e594fc1e837e51ffa255",
+ "sources": [
+  {
+   "url": "https://bible-api.com/psalm%20121?translation=web",
+   "opened": "2026-12-26",
+   "page_sha": "d40c522fb92a4b73eaba27aa11adac8c8d3a313d07a0179c7925bd85f15d5adc",
+   "edition": "World English Bible",
+   "licence": "Public domain",
+   "units": [
+    "I will lift up my eyes to the hills.\nWhere does my help come from?",
+    "My help comes from Yahweh,\nwho made heaven and earth.",
+    "He will not allow your foot to be moved.\nHe who keeps you will not slumber.",
+    "Behold, he who keeps Israel\nwill neither slumber nor sleep.",
+    "Yahweh is your keeper.\nYahweh is your shade on your right hand.",
+    "The sun will not harm you by day,\nnor the moon by night.",
+    "Yahweh will keep you from all evil.\nHe will keep your soul.",
+    "Yahweh will keep your going out and your coming in,\nfrom this time forward, and forever more."
+   ]
+  },
+  {
+   "url": "https://ebible.org/eng-web/PSA121.htm",
+   "opened": "2026-12-26",
+   "page_sha": "fe90669f545d265f0c8bea0c57869d4e45128143c0b7edc727f6cb831e10219d",
+   "edition": null,
+   "licence": "Public domain",
+   "units": [
+    "iwillliftupmyeyestothehillswheredoesmyhelpcomefrom",
+    "myhelpcomesfromyahwehwhomadeheavenandearth",
+    "hewillnotallowyourfoottobemovedhewhokeepsyouwillnotslumber",
+    "beholdhewhokeepsisraelwillneitherslumbernorsleep",
+    "yahwehisyourkeeperyahwehisyourshadeonyourrighthand",
+    "thesunwillnotharmyoubydaynorthemoonbynight",
+    "yahwehwillkeepyoufromallevilhewillkeepyoursoul",
+    "yahwehwillkeepyourgoingoutandyourcominginfromthistimeforwardandforevermore"
+   ]
+  }
+ ]
+}

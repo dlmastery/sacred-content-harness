@@ -1,0 +1,61 @@
+{
+ "units": [
+  {
+   "n": 1,
+   "text": "Yahweh is my shepherd:\nI shall lack nothing."
+  },
+  {
+   "n": 2,
+   "text": "He makes me lie down in green pastures.\nHe leads me beside still waters."
+  },
+  {
+   "n": 3,
+   "text": "He restores my soul.\nHe guides me in the paths of righteousness for his name’s sake."
+  },
+  {
+   "n": 4,
+   "text": "Even though I walk through the valley of the shadow of death,\nI will fear no evil, for you are with me.\nYour rod and your staff,\nthey comfort me."
+  },
+  {
+   "n": 5,
+   "text": "You prepare a table before me\nin the presence of my enemies.\nYou anoint my head with oil.\nMy cup runs over."
+  },
+  {
+   "n": 6,
+   "text": "Surely goodness and loving kindness shall follow me all the days of my life,\nand I will dwell in Yahweh’s house forever."
+  }
+ ],
+ "sha256": "d2e4f959aa5d82e35b5eb14949eba714a315f8524838c3ea33ec75815753b48e",
+ "sources": [
+  {
+   "url": "https://bible-api.com/psalm%2023?translation=web",
+   "opened": "2026-12-26",
+   "page_sha": "dc5cf0001ea53b71ccc592f65c45d881a80a23630e51b03761e286175dc95d48",
+   "edition": "World English Bible",
+   "licence": "Public domain",
+   "units": [
+    "Yahweh is my shepherd:\nI shall lack nothing.",
+    "He makes me lie down in green pastures.\nHe leads me beside still waters.",
+    "He restores my soul.\nHe guides me in the paths of righteousness for his name’s sake.",
+    "Even though I walk through the valley of the shadow of death,\nI will fear no evil, for you are with me.\nYour rod and your staff,\nthey comfort me.",
+    "You prepare a table before me\nin the presence of my enemies.\nYou anoint my head with oil.\nMy cup runs over.",
+    "Surely goodness and loving kindness shall follow me all the days of my life,\nand I will dwell in Yahweh’s house forever."
+   ]
+  },
+  {
+   "url": "https://ebible.org/eng-web/PSA023.htm",
+   "opened": "2026-12-26",
+   "page_sha": "4f2101a4746eba6506dfe5514e59a156d2f63a7f6e874920eea21e025d7fc05e",
+   "edition": null,
+   "licence": "Public domain",
+   "units": [
+    "yahwehismyshepherdishalllacknothing",
+    "hemakesmeliedowningreenpasturesheleadsmebesidestillwaters",
+    "herestoresmysoulheguidesmeinthepathsofrighteousnessforhisnamessake",
+    "eventhoughiwalkthroughthevalleyoftheshadowofdeathiwillfearnoevilforyouarewithmeyourrodandyourstafftheycomfortme",
+    "youprepareatablebeforemeinthepresenceofmyenemiesyouanointmyheadwithoilmycuprunsover",
+    "surelygoodnessandlovingkindnessshallfollowmeallthedaysofmylifeandiwilldwellinyahwehshouseforever"
+   ]
+  }
+ ]
+}
